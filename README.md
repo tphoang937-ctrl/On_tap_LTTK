@@ -19,11 +19,15 @@ Mở **[INDEX.md](INDEX.md)** để xem toàn bộ Bản đồ ôn thi (MOC) v�
 
 ```text
 On_tap_LTTK/
-├── INDEX.md          # Bản đồ ôn thi (MOC) liệt kê toàn bộ ghi chú
-├── tong-quan/        # 5 bài: cấu trúc đề, khung ý a/b/c, quy trình 4 bước, công thức, mẹo thi
-├── dang-bai/         # 10 bài: hướng dẫn từng phép kiểm định và phân tích SPSS
-├── chi-so/           # 14 bài: giải thích chi tiết từng chỉ số trong bảng kết quả SPSS
-└── de-thi/           # Đề thi gốc (PDF) và bản tóm tắt đáp án Đề 01, Đề 02 (HK1 2024–2025)
+├── INDEX.md            # Bản đồ ôn thi (MOC) liệt kê toàn bộ ghi chú
+├── tong-quan/          # 5 bài: cấu trúc đề, khung ý a/b/c, quy trình 4 bước, công thức, mẹo thi
+├── dang-bai/           # 10 bài: hướng dẫn từng phép kiểm định và phân tích SPSS
+├── chi-so/             # 14 bài: giải thích chi tiết từng chỉ số trong bảng kết quả SPSS
+├── de-thi/             # Đề thi gốc (PDF) và bản tóm tắt đáp án Đề 01, Đề 02 (HK1 2024–2025)
+├── giai-thuc-hanh/     # 14 folder giải chi tiết đề thực hành (thao tác SPSS + bảng kết quả SPSS)
+├── Đề Bài Thực Hành/   # 15 ảnh chụp đề bài thực hành
+├── Bộ dữ liệu/         # 24 tệp dữ liệu thực hành SPSS (.sav)
+└── Sách-Giáo Trình/    # Giáo trình và bảng phân phối tham khảo
 ```
 
 ## Các dạng bài trọng tâm
@@ -52,6 +56,10 @@ On_tap_LTTK/
 |---|---|---|---|
 | **Đề 01** | Binomial, One-Sample T, Paired-Samples T, Chi-Square | [de-thi-01.md](de-thi/de-thi-01.md) | [de-01.pdf](de-thi/de-01.pdf) |
 | **Đề 02** | Independent-Samples T + Levene, One-Sample T, Paired-Samples T, Chi-Square | [de-thi-02.md](de-thi/de-thi-02.md) | [de-02.pdf](de-thi/de-02.pdf) |
+
+## Giải đề thực hành SPSS
+
+Xem danh mục đầy đủ tại **[giai-thuc-hanh/README.md](giai-thuc-hanh/README.md)** — gồm **14 thư mục lời giải riêng** cho từng đề trong [`Đề Bài Thực Hành/`](Đề%20Bài%20Thực%20Hành/), trình bày chi tiết các bước thao tác trên SPSS, bảng kết quả SPSS tính trực tiếp từ [`Bộ dữ liệu/`](Bộ%20dữ%20liệu/) và phân tích kết luận.
 
 ## Cách sử dụng
 

@@ -50,3 +50,7 @@ Học phần 858006, ĐH Sài Gòn. Thi tự luận 90 phút, đọc và phân t
 
 - [Đề thi 01 (HK1 2024–2025) – Tóm tắt và đáp án chính](de-thi/de-thi-01.md): Binomial, One-Sample, Paired, Chi-Square và [đề thi đầy đủ](de-thi/de-01.pdf)
 - [Đề thi 02 (HK1 2024–2025) – Tóm tắt và đáp án chính](de-thi/de-thi-02.md): Independent + Levene, One-Sample, Paired, Chi-Square và [đề thi đầy đủ](de-thi/de-02.pdf)
+
+## 5. Giải đề thực hành SPSS
+
+- [Danh mục 14 bài thực hành SPSS](giai-thuc-hanh/README.md): hướng dẫn từng bước thao tác SPSS, bảng kết quả chuẩn SPSS và phân tích kết luận cho toàn bộ đề trong [`Đề Bài Thực Hành/`](Đề%20Bài%20Thực%20Hành/) và [`Bộ dữ liệu/`](Bộ%20dữ%20liệu/)

@@ -48,5 +48,5 @@ Học phần 858006, ĐH Sài Gòn. Thi tự luận 90 phút, đọc và phân t
 
 ## 4. Đề thi
 
-- [Đề thi 01 (HK1 2024–2025) – Tóm tắt và đáp án chính](de-thi/de-thi-01.md): Binomial, One-Sample, Paired, Chi-Square
-- [Đề thi 02 (HK1 2024–2025) – Tóm tắt và đáp án chính](de-thi/de-thi-02.md): Independent + Levene, One-Sample, Paired, Chi-Square
+- [Đề thi 01 (HK1 2024–2025) – Tóm tắt và đáp án chính](de-thi/de-thi-01.md): Binomial, One-Sample, Paired, Chi-Square và [đề thi đầy đủ](de-thi/de-01.pdf)
+- [Đề thi 02 (HK1 2024–2025) – Tóm tắt và đáp án chính](de-thi/de-thi-02.md): Independent + Levene, One-Sample, Paired, Chi-Square và [đề thi đầy đủ](de-thi/de-02.pdf)

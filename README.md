@@ -1,0 +1,63 @@
+# Ôn tập Lý thuyết thống kê (HP 858006 – ĐH Sài Gòn)
+
+Bộ ghi chú và tài liệu ôn thi học phần **Lý thuyết thống kê** (mã học phần `858006`, Đại học Sài Gòn), được tổ chức theo dạng liên kết chéo — đọc trực tiếp trên GitHub hoặc mở làm vault trên **Obsidian**.
+
+> **Thông tin kỳ thi:** Tự luận · Đề đóng (không dùng tài liệu) · **90 phút** · Đọc và phân tích bảng kết quả xuất từ **SPSS** · Mức ý nghĩa mặc định $\alpha = 0{,}05$.
+
+## Bắt đầu nhanh
+
+Mở **[INDEX.md](INDEX.md)** để xem toàn bộ Bản đồ ôn thi (MOC) với đầy đủ liên kết đến từng chủ đề.
+
+### Lộ trình ôn tập gợi ý
+
+1. **Nắm khung đề thi:** Đọc [Cấu trúc đề thi](tong-quan/tq-cau-truc-de-thi.md), [Ba dạng yêu cầu cốt lõi (ý a, b, c)](tong-quan/tq-ba-dang-yeu-cau.md), [Quy trình kiểm định 4 bước](tong-quan/tq-quy-trinh-kiem-dinh-4-buoc.md) và [Bảng công thức](tong-quan/tq-bang-cong-thuc.md).
+2. **Học kỹ các dạng bài trọng tâm (`★★★`):** Ưu tiên 6 phép kiểm định xuất hiện trực tiếp trong đề thi gần đây.
+3. **Tra cứu chỉ số SPSS:** Ôn cách giải thích từng cột/chỉ số cho ý `a` trong thư mục [`chi-so/`](chi-so/).
+4. **Luyện đề và rà bẫy:** Tự giải 2 đề thi thật trong [`de-thi/`](de-thi/) rồi đối chiếu đáp án cùng [Phân bổ thời gian và mẹo làm bài](tong-quan/tq-phan-bo-thoi-gian-va-meo.md).
+
+## Cấu trúc thư mục
+
+```text
+On_tap_LTTK/
+├── INDEX.md          # Bản đồ ôn thi (MOC) liệt kê toàn bộ ghi chú
+├── tong-quan/        # 5 bài: cấu trúc đề, khung ý a/b/c, quy trình 4 bước, công thức, mẹo thi
+├── dang-bai/         # 10 bài: hướng dẫn từng phép kiểm định và phân tích SPSS
+├── chi-so/           # 14 bài: giải thích chi tiết từng chỉ số trong bảng kết quả SPSS
+└── de-thi/           # Đề thi gốc (PDF) và bản tóm tắt đáp án Đề 01, Đề 02 (HK1 2024–2025)
+```
+
+## Các dạng bài trọng tâm
+
+### Ưu tiên cao (`★★★` – đã xuất hiện trong đề thi)
+
+| Dạng bài | Mục đích sử dụng |
+|---|---|
+| [One-Sample T Test](dang-bai/db-02-one-sample-t-test.md) | So sánh trung bình một mẫu với một giá trị báo cáo ($\mu_0$) |
+| [Levene's Test](dang-bai/db-04-levene-test.md) | Kiểm định đồng nhất phương sai để chọn hàng số liệu |
+| [Independent-Samples T Test](dang-bai/db-05-independent-t-test.md) | So sánh trung bình của hai nhóm độc lập |
+| [Paired-Samples T Test](dang-bai/db-06-paired-t-test.md) | So sánh trung bình theo cặp (cùng đối tượng, trước – sau) |
+| [Crosstabs / Chi-Square](dang-bai/db-09-chi-square.md) | Kiểm định tính độc lập giữa hai biến định tính |
+| [Binomial Test](dang-bai/db-10-binomial-test.md) | Kiểm định một tỉ lệ công bố |
+
+### Bổ trợ & mở rộng (`★★` / `★`)
+
+- [Thống kê mô tả theo nhóm (Descriptives)](dang-bai/db-01-thong-ke-mo-ta.md) `★★`
+- [Kiểm định phân phối chuẩn (Shapiro-Wilk)](dang-bai/db-03-shapiro-wilk.md) `★★`
+- [ANOVA một nhân tố và Post Hoc Tukey](dang-bai/db-08-anova-tukey.md) `★★`
+- [Kiểm định phi tham số về trung vị](dang-bai/db-07-phi-tham-so-trung-vi.md) `★`
+
+## Đề thi tham khảo (HK1 2024–2025)
+
+| Đề thi | Nội dung chính | Tóm tắt & đáp án | Đề gốc |
+|---|---|---|---|
+| **Đề 01** | Binomial, One-Sample T, Paired-Samples T, Chi-Square | [de-thi-01.md](de-thi/de-thi-01.md) | [de-01.pdf](de-thi/de-01.pdf) |
+| **Đề 02** | Independent-Samples T + Levene, One-Sample T, Paired-Samples T, Chi-Square | [de-thi-02.md](de-thi/de-thi-02.md) | [de-02.pdf](de-thi/de-02.pdf) |
+
+## Cách sử dụng
+
+- **Xem trực tiếp trên GitHub:** Duyệt từ [INDEX.md](INDEX.md) hoặc mở từng thư mục tương ứng; các liên kết nội bộ và công thức toán học (LaTeX) đều hiển thị trực tiếp.
+- **Mở bằng Obsidian:** Clone repository và mở thư mục `On_tap_LTTK` như một Vault để tận dụng thẻ (`tags`), Graph View và tìm kiếm nhanh theo chỉ số/dạng bài:
+
+```bash
+git clone https://github.com/tphoang937-ctrl/On_tap_LTTK.git
+```

@@ -8,7 +8,9 @@ tags: [lttk, thuc-hanh, spss, binomial, ti-le]
 
 ## 1. Đề bài & Dữ liệu
 
-- **Ảnh đề gốc:** [Đề thực hành 10](../../Đề%20Bài%20Thực%20Hành/bai-10-kiem-dinh-ti-le-sinh-vien.jpg)
+- **Ảnh đề gốc:** [de-bai.jpg](de-bai.jpg)
+
+![Đề bài](de-bai.jpg)
 - **Tệp dữ liệu:** [`VD5-Ti le gioi New.sav`](../../Bộ%20dữ%20liệu/VD5-Ti%20le%20gioi%20New.sav) ($N = 490$ sinh viên)
 - **Biến sử dụng:**
   - `GIOITINH`: `1 = Nam`, `2 = Nu` *(dòng đầu tiên trong tệp mang giá trị `1 = Nam`)*

@@ -8,7 +8,9 @@ tags: [lttk, thuc-hanh, spss, independent-t, levene]
 
 ## 1. Đề bài & Dữ liệu
 
-- **Ảnh đề gốc:** [Đề thực hành 05](../../Đề%20Bài%20Thực%20Hành/bai-05-so-sanh-hai-trung-binh-doc-lap.jpg)
+- **Ảnh đề gốc:** [de-bai.jpg](de-bai.jpg)
+
+![Đề bài](de-bai.jpg)
 - **Tệp dữ liệu:**
   - Ý a: [`VD1.Thoi gian cho-C12.sav`](../../Bộ%20dữ%20liệu/VD1.Thoi%20gian%20cho-C12.sav) ($N = 100$; `CaLV`: `1 = Ca ngày (từ 8h–15h)`, `2 = Ca tối (từ 15h–22h)`)
   - Ý b: [`VD1.Thoi gian cho-BaCa.sav`](../../Bộ%20dữ%20liệu/VD1.Thoi%20gian%20cho-BaCa.sav) ($N = 100$; `CaLV`: `1 = Ca sáng`, `2 = Ca chiều`, `3 = Ca tối`)

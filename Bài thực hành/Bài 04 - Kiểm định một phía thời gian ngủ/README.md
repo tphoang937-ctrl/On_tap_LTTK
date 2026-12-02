@@ -8,7 +8,9 @@ tags: [lttk, thuc-hanh, spss, one-sample-t, mot-phia]
 
 ## 1. Đề bài & Dữ liệu
 
-- **Ảnh đề gốc:** [Đề thực hành 04](../../Đề%20Bài%20Thực%20Hành/bai-04-kiem-dinh-mot-phia-thoi-gian-ngu.jpg)
+- **Ảnh đề gốc:** [de-bai.jpg](de-bai.jpg)
+
+![Đề bài](de-bai.jpg)
 - **Tệp dữ liệu:** [`VD2-OneSample-Data.sav`](../../Bộ%20dữ%20liệu/VD2-OneSample-Data.sav) ($N = 120$ sinh viên)
 - **Biến sử dụng:** `NGU` (*Thời gian ngủ*, đơn vị: phút)
 - **Yêu cầu (mức ý nghĩa $\alpha = 5\%$):**

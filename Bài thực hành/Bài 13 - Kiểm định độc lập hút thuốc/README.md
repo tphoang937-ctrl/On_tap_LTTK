@@ -8,7 +8,9 @@ tags: [lttk, thuc-hanh, spss, chi-square, crosstabs]
 
 ## 1. Đề bài & Dữ liệu
 
-- **Ảnh đề gốc:** [Đề thực hành 13](../../Đề%20Bài%20Thực%20Hành/bai-13-kiem-dinh-doc-lap-hut-thuoc.jpg)
+- **Ảnh đề gốc:** [de-bai.jpg](de-bai.jpg)
+
+![Đề bài](de-bai.jpg)
 - **Tệp dữ liệu:** [`VD7-Hut thuoc la.sav`](../../Bộ%20dữ%20liệu/VD7-Hut%20thuoc%20la.sav) ($N = 200$ quan sát sơ cấp; tương đương tệp tần số [`VD7-Hut thuoc la - Tan so.sav`](../../Bộ%20dữ%20liệu/VD7-Hut%20thuoc%20la%20-%20Tan%20so.sav))
 - **Biến sử dụng:**
   - `Hutthuocla`: `0 = Không hút thuốc lá`, `1 = Hút ít`, `2 = Hút thường xuyên`

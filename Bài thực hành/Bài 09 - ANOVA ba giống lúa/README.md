@@ -8,9 +8,10 @@ tags: [lttk, thuc-hanh, spss, shapiro-wilk, levene, anova, tukey]
 
 ## 1. Đề bài & Dữ liệu
 
-- **Ảnh đề gốc:**
-  - Phần 1 (ý a, b): [Ví dụ 3 – Phần 1](../../Đề%20Bài%20Thực%20Hành/bai-09a-anova-ba-giong-lua.jpg)
-  - Phần 2 (ý c, d): [Ví dụ 3 – Phần 2](../../Đề%20Bài%20Thực%20Hành/bai-09b-anova-ba-giong-lua-tiep.jpg)
+- **Ảnh đề gốc:** [Phần 1 (ý a, b)](de-bai-1.jpg) · [Phần 2 (ý c, d)](de-bai-2.jpg)
+
+![Đề bài phần 1](de-bai-1.jpg)
+![Đề bài phần 2](de-bai-2.jpg)
 - **Tệp dữ liệu:** [`VD3-ANOVA-Data.sav`](../../Bộ%20dữ%20liệu/VD3-ANOVA-Data.sav) ($N = 122$ thửa ruộng: $40$ thửa Giống A, $44$ thửa Giống B, $38$ thửa Giống C)
 - **Biến sử dụng:**
   - `NSUAT` (*Năng suất (tạ/ha)*)

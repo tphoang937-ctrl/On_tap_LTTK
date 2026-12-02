@@ -8,7 +8,9 @@ tags: [lttk, thuc-hanh, spss, anova, tukey, levene]
 
 ## 1. Đề bài & Dữ liệu
 
-- **Ảnh đề gốc:** [Đề thực hành 08](../../Đề%20Bài%20Thực%20Hành/bai-08-anova-ba-ca-lam-viec.jpg)
+- **Ảnh đề gốc:** [de-bai.jpg](de-bai.jpg)
+
+![Đề bài](de-bai.jpg)
 - **Tệp dữ liệu:** [`VD1.Thoi gian cho-BaCa.sav`](../../Bộ%20dữ%20liệu/VD1.Thoi%20gian%20cho-BaCa.sav) ($N = 100$)
 - **Biến sử dụng:**
   - `Thoigiancho` (*Thời gian chờ*, đơn vị: giây)
@@ -115,4 +117,4 @@ Dựa vào bảng **Multiple Comparisons (Tukey HSD)** và **Homogeneous Subsets
 - **Lớn nhất:** **Ca tối** ($53{,}02$ giây) có thời gian chờ trung bình cao hơn đáng kể so với cả hai ca còn lại (cao hơn trung bình khoảng $15{,}3\text{–}15{,}6$ giây).
 - **Nhỏ nhất:** **Ca sáng** ($37{,}69$ giây) và **Ca chiều** ($37{,}42$ giây) đều thuộc nhóm thấp hơn và **không khác biệt nhau về mặt thống kê** (cùng là nhóm có thời gian chờ trung bình thấp nhất).
 
-Related: [ANOVA và Tukey](../../Dạng%20bài/db-08-anova-tukey.md) · [Levene](../../Dạng%20bài/db-04-levene-test.md) · [Bài 05 (Independent T)](../Bài%2005%20-%20So%20sánh%20hai%20trung%20bình%20độc%20lập/giai.md)
+Related: [ANOVA và Tukey](../../Dạng%20bài/db-08-anova-tukey.md) · [Levene](../../Dạng%20bài/db-04-levene-test.md) · [Bài 05 (Independent T)](../Bài%2005%20-%20So%20sánh%20hai%20trung%20bình%20độc%20lập/README.md)

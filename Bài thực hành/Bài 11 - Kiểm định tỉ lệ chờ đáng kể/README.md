@@ -8,7 +8,9 @@ tags: [lttk, thuc-hanh, spss, binomial, ti-le]
 
 ## 1. Đề bài & Dữ liệu
 
-- **Ảnh đề gốc:** [Đề thực hành 11](../../Đề%20Bài%20Thực%20Hành/bai-11-kiem-dinh-ti-le-cho-dang-ke.jpg)
+- **Ảnh đề gốc:** [de-bai.jpg](de-bai.jpg)
+
+![Đề bài](de-bai.jpg)
 - **Tệp dữ liệu:** [`VD1.Thoi gian cho.sav`](../../Bộ%20dữ%20liệu/VD1.Thoi%20gian%20cho.sav) ($N = 100$)
 - **Biến sử dụng:** `Thoigiancho` (*Thời gian chờ*, đơn vị: giây; các giá trị rời rạc `0, 10, 20, ..., 90`)
 - **Yêu cầu (mặc định $\alpha = 5\%$):**
@@ -83,4 +85,4 @@ tags: [lttk, thuc-hanh, spss, binomial, ti-le]
    - `Exact Sig. (1-tailed)` $= 0{,}150 > 0{,}05$.
 3. **Quyết định & Kết luận:** Chưa đủ cơ sở bác bỏ $H_0$. Ở mức ý nghĩa $5\%$, **chưa đủ bằng chứng thống kê để kết luận tỉ lệ khách hàng phải chờ đáng kể của siêu thị lớn hơn $25\%$** (mặc dù tỉ lệ quan sát trong mẫu là $30\%$, chênh lệch này chưa có ý nghĩa thống kê).
 
-Related: [Binomial Test](../../Dạng%20bài/db-10-binomial-test.md) · [Observed / Test Prop.](../../Chỉ%20số/cs-observed-test-prop.md) · [Bài 12 (So sánh hai tỉ lệ)](../Bài%2012%20-%20So%20sánh%20hai%20tỉ%20lệ/giai.md)
+Related: [Binomial Test](../../Dạng%20bài/db-10-binomial-test.md) · [Observed / Test Prop.](../../Chỉ%20số/cs-observed-test-prop.md) · [Bài 12 (So sánh hai tỉ lệ)](../Bài%2012%20-%20So%20sánh%20hai%20tỉ%20lệ/README.md)

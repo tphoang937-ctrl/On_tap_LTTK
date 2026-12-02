@@ -8,7 +8,9 @@ tags: [lttk, thuc-hanh, spss, uoc-luong]
 
 ## 1. Đề bài & Dữ liệu
 
-- **Ảnh đề gốc:** [Đề thực hành 01](../../Đề%20Bài%20Thực%20Hành/bai-01-uoc-luong-trung-binh.jpg)
+- **Ảnh đề gốc:** [de-bai.jpg](de-bai.jpg)
+
+![Đề bài](de-bai.jpg)
 - **Tệp dữ liệu:** [`VD1.Thoi gian cho.sav`](../../Bộ%20dữ%20liệu/VD1.Thoi%20gian%20cho.sav) ($N = 100$)
 - **Biến sử dụng:** `Thoigiancho` (*Thời gian chờ*, đơn vị: giây)
 - **Yêu cầu:**

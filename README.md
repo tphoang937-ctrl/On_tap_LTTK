@@ -24,8 +24,7 @@ On_tap_LTTK/
 ├── Dạng bài/           # 10 bài: hướng dẫn từng phép kiểm định và phân tích SPSS
 ├── Chỉ số/             # 14 bài: giải thích chi tiết từng chỉ số trong bảng kết quả SPSS
 ├── Đề thi/             # Đề thi gốc (PDF) và bản tóm tắt đáp án Đề 01, Đề 02 (HK1 2024–2025)
-├── Giải thực hành/     # 14 folder giải chi tiết đề thực hành (thao tác SPSS + bảng kết quả SPSS)
-├── Đề Bài Thực Hành/   # 15 ảnh chụp đề bài thực hành
+├── Bài thực hành/      # 14 bài thực hành (đề bài + thao tác SPSS + bảng kết quả SPSS)
 ├── Bộ dữ liệu/         # 24 tệp dữ liệu thực hành SPSS (.sav)
 └── Sách-Giáo Trình/    # Giáo trình và bảng phân phối tham khảo
 ```
@@ -57,9 +56,9 @@ On_tap_LTTK/
 | **Đề 01** | Binomial, One-Sample T, Paired-Samples T, Chi-Square | [de-thi-01.md](Đề%20thi/de-thi-01.md) | [de-01.pdf](Đề%20thi/de-01.pdf) |
 | **Đề 02** | Independent-Samples T + Levene, One-Sample T, Paired-Samples T, Chi-Square | [de-thi-02.md](Đề%20thi/de-thi-02.md) | [de-02.pdf](Đề%20thi/de-02.pdf) |
 
-## Giải đề thực hành SPSS
+## Bài thực hành SPSS (Đề bài & Lời giải)
 
-Xem danh mục đầy đủ tại **[Giải thực hành/README.md](Giải%20thực%20hành/README.md)** — gồm **14 thư mục lời giải riêng** cho từng đề trong [`Đề Bài Thực Hành/`](Đề%20Bài%20Thực%20Hành/), trình bày chi tiết các bước thao tác trên SPSS, bảng kết quả SPSS tính trực tiếp từ [`Bộ dữ liệu/`](Bộ%20dữ%20liệu/) và phân tích kết luận.
+Xem danh mục đầy đủ tại **[Bài thực hành/README.md](Bài%20thực%20hành/README.md)** — gồm **14 thư mục lời giải riêng** (để chung ảnh đề gốc và lời giải trong từng thư mục bài), trình bày chi tiết các bước thao tác trên SPSS, bảng kết quả SPSS tính trực tiếp từ [`Bộ dữ liệu/`](Bộ%20dữ%20liệu/) và phân tích kết luận.
 
 ## Cách sử dụng
 

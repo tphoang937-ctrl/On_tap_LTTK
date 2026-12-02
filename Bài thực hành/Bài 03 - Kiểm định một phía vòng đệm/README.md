@@ -8,7 +8,9 @@ tags: [lttk, thuc-hanh, spss, one-sample-t, mot-phia]
 
 ## 1. Đề bài & Dữ liệu
 
-- **Ảnh đề gốc:** [Đề thực hành 03](../../Đề%20Bài%20Thực%20Hành/bai-03-kiem-dinh-mot-phia-vong-dem.jpg)
+- **Ảnh đề gốc:** [de-bai.jpg](de-bai.jpg)
+
+![Đề bài](de-bai.jpg)
 - **Tệp dữ liệu:** [`Data-OneSample.sav`](../../Bộ%20dữ%20liệu/Data-OneSample.sav) ($N = 144$, biến `DK_MM` – *Đường kính trong của vòng đệm (mm)*)
 - **Yêu cầu (mức ý nghĩa $\alpha = 5\%$):**
   - **a.** Bộ phận lắp ráp nghi ngờ đường kính trong trung bình **nhỏ hơn** $20\text{ mm}$. Dữ liệu có phản ánh đúng nhận định này không?

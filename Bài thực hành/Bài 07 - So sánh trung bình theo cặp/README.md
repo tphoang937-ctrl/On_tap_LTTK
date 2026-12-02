@@ -8,7 +8,9 @@ tags: [lttk, thuc-hanh, spss, paired-t]
 
 ## 1. Đề bài & Dữ liệu
 
-- **Ảnh đề gốc:** [Đề thực hành 07](../../Đề%20Bài%20Thực%20Hành/bai-07-so-sanh-trung-binh-theo-cap.jpg)
+- **Ảnh đề gốc:** [de-bai.jpg](de-bai.jpg)
+
+![Đề bài](de-bai.jpg)
 - **Tệp dữ liệu:** [`VD3-SV dong hoc phi.sav`](../../Bộ%20dữ%20liệu/VD3-SV%20dong%20hoc%20phi.sav) ($N = 59$ cặp quan sát)
 - **Biến sử dụng:**
   - `OLD` (*Quy trình cũ*, thang điểm $1\text{–}10$)

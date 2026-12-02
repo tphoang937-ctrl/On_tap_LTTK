@@ -10,21 +10,21 @@ Mở **[INDEX.md](INDEX.md)** để xem toàn bộ Bản đồ ôn thi (MOC) v�
 
 ### Lộ trình ôn tập gợi ý
 
-1. **Nắm khung đề thi:** Đọc [Cấu trúc đề thi](tong-quan/tq-cau-truc-de-thi.md), [Ba dạng yêu cầu cốt lõi (ý a, b, c)](tong-quan/tq-ba-dang-yeu-cau.md), [Quy trình kiểm định 4 bước](tong-quan/tq-quy-trinh-kiem-dinh-4-buoc.md) và [Bảng công thức](tong-quan/tq-bang-cong-thuc.md).
+1. **Nắm khung đề thi:** Đọc [Cấu trúc đề thi](Tổng%20quan/tq-cau-truc-de-thi.md), [Ba dạng yêu cầu cốt lõi (ý a, b, c)](Tổng%20quan/tq-ba-dang-yeu-cau.md), [Quy trình kiểm định 4 bước](Tổng%20quan/tq-quy-trinh-kiem-dinh-4-buoc.md) và [Bảng công thức](Tổng%20quan/tq-bang-cong-thuc.md).
 2. **Học kỹ các dạng bài trọng tâm (`★★★`):** Ưu tiên 6 phép kiểm định xuất hiện trực tiếp trong đề thi gần đây.
-3. **Tra cứu chỉ số SPSS:** Ôn cách giải thích từng cột/chỉ số cho ý `a` trong thư mục [`chi-so/`](chi-so/).
-4. **Luyện đề và rà bẫy:** Tự giải 2 đề thi thật trong [`de-thi/`](de-thi/) rồi đối chiếu đáp án cùng [Phân bổ thời gian và mẹo làm bài](tong-quan/tq-phan-bo-thoi-gian-va-meo.md).
+3. **Tra cứu chỉ số SPSS:** Ôn cách giải thích từng cột/chỉ số cho ý `a` trong thư mục [`Chỉ số/`](Chỉ%20số/).
+4. **Luyện đề và rà bẫy:** Tự giải 2 đề thi thật trong [`Đề thi/`](Đề%20thi/) rồi đối chiếu đáp án cùng [Phân bổ thời gian và mẹo làm bài](Tổng%20quan/tq-phan-bo-thoi-gian-va-meo.md).
 
 ## Cấu trúc thư mục
 
 ```text
 On_tap_LTTK/
 ├── INDEX.md            # Bản đồ ôn thi (MOC) liệt kê toàn bộ ghi chú
-├── tong-quan/          # 5 bài: cấu trúc đề, khung ý a/b/c, quy trình 4 bước, công thức, mẹo thi
-├── dang-bai/           # 10 bài: hướng dẫn từng phép kiểm định và phân tích SPSS
-├── chi-so/             # 14 bài: giải thích chi tiết từng chỉ số trong bảng kết quả SPSS
-├── de-thi/             # Đề thi gốc (PDF) và bản tóm tắt đáp án Đề 01, Đề 02 (HK1 2024–2025)
-├── giai-thuc-hanh/     # 14 folder giải chi tiết đề thực hành (thao tác SPSS + bảng kết quả SPSS)
+├── Tổng quan/          # 5 bài: cấu trúc đề, khung ý a/b/c, quy trình 4 bước, công thức, mẹo thi
+├── Dạng bài/           # 10 bài: hướng dẫn từng phép kiểm định và phân tích SPSS
+├── Chỉ số/             # 14 bài: giải thích chi tiết từng chỉ số trong bảng kết quả SPSS
+├── Đề thi/             # Đề thi gốc (PDF) và bản tóm tắt đáp án Đề 01, Đề 02 (HK1 2024–2025)
+├── Giải thực hành/     # 14 folder giải chi tiết đề thực hành (thao tác SPSS + bảng kết quả SPSS)
 ├── Đề Bài Thực Hành/   # 15 ảnh chụp đề bài thực hành
 ├── Bộ dữ liệu/         # 24 tệp dữ liệu thực hành SPSS (.sav)
 └── Sách-Giáo Trình/    # Giáo trình và bảng phân phối tham khảo
@@ -36,30 +36,30 @@ On_tap_LTTK/
 
 | Dạng bài | Mục đích sử dụng |
 |---|---|
-| [One-Sample T Test](dang-bai/db-02-one-sample-t-test.md) | So sánh trung bình một mẫu với một giá trị báo cáo ($\mu_0$) |
-| [Levene's Test](dang-bai/db-04-levene-test.md) | Kiểm định đồng nhất phương sai để chọn hàng số liệu |
-| [Independent-Samples T Test](dang-bai/db-05-independent-t-test.md) | So sánh trung bình của hai nhóm độc lập |
-| [Paired-Samples T Test](dang-bai/db-06-paired-t-test.md) | So sánh trung bình theo cặp (cùng đối tượng, trước – sau) |
-| [Crosstabs / Chi-Square](dang-bai/db-09-chi-square.md) | Kiểm định tính độc lập giữa hai biến định tính |
-| [Binomial Test](dang-bai/db-10-binomial-test.md) | Kiểm định một tỉ lệ công bố |
+| [One-Sample T Test](Dạng%20bài/db-02-one-sample-t-test.md) | So sánh trung bình một mẫu với một giá trị báo cáo ($\mu_0$) |
+| [Levene's Test](Dạng%20bài/db-04-levene-test.md) | Kiểm định đồng nhất phương sai để chọn hàng số liệu |
+| [Independent-Samples T Test](Dạng%20bài/db-05-independent-t-test.md) | So sánh trung bình của hai nhóm độc lập |
+| [Paired-Samples T Test](Dạng%20bài/db-06-paired-t-test.md) | So sánh trung bình theo cặp (cùng đối tượng, trước – sau) |
+| [Crosstabs / Chi-Square](Dạng%20bài/db-09-chi-square.md) | Kiểm định tính độc lập giữa hai biến định tính |
+| [Binomial Test](Dạng%20bài/db-10-binomial-test.md) | Kiểm định một tỉ lệ công bố |
 
 ### Bổ trợ & mở rộng (`★★` / `★`)
 
-- [Thống kê mô tả theo nhóm (Descriptives)](dang-bai/db-01-thong-ke-mo-ta.md) `★★`
-- [Kiểm định phân phối chuẩn (Shapiro-Wilk)](dang-bai/db-03-shapiro-wilk.md) `★★`
-- [ANOVA một nhân tố và Post Hoc Tukey](dang-bai/db-08-anova-tukey.md) `★★`
-- [Kiểm định phi tham số về trung vị](dang-bai/db-07-phi-tham-so-trung-vi.md) `★`
+- [Thống kê mô tả theo nhóm (Descriptives)](Dạng%20bài/db-01-thong-ke-mo-ta.md) `★★`
+- [Kiểm định phân phối chuẩn (Shapiro-Wilk)](Dạng%20bài/db-03-shapiro-wilk.md) `★★`
+- [ANOVA một nhân tố và Post Hoc Tukey](Dạng%20bài/db-08-anova-tukey.md) `★★`
+- [Kiểm định phi tham số về trung vị](Dạng%20bài/db-07-phi-tham-so-trung-vi.md) `★`
 
 ## Đề thi tham khảo (HK1 2024–2025)
 
 | Đề thi | Nội dung chính | Tóm tắt & đáp án | Đề gốc |
 |---|---|---|---|
-| **Đề 01** | Binomial, One-Sample T, Paired-Samples T, Chi-Square | [de-thi-01.md](de-thi/de-thi-01.md) | [de-01.pdf](de-thi/de-01.pdf) |
-| **Đề 02** | Independent-Samples T + Levene, One-Sample T, Paired-Samples T, Chi-Square | [de-thi-02.md](de-thi/de-thi-02.md) | [de-02.pdf](de-thi/de-02.pdf) |
+| **Đề 01** | Binomial, One-Sample T, Paired-Samples T, Chi-Square | [de-thi-01.md](Đề%20thi/de-thi-01.md) | [de-01.pdf](Đề%20thi/de-01.pdf) |
+| **Đề 02** | Independent-Samples T + Levene, One-Sample T, Paired-Samples T, Chi-Square | [de-thi-02.md](Đề%20thi/de-thi-02.md) | [de-02.pdf](Đề%20thi/de-02.pdf) |
 
 ## Giải đề thực hành SPSS
 
-Xem danh mục đầy đủ tại **[giai-thuc-hanh/README.md](giai-thuc-hanh/README.md)** — gồm **14 thư mục lời giải riêng** cho từng đề trong [`Đề Bài Thực Hành/`](Đề%20Bài%20Thực%20Hành/), trình bày chi tiết các bước thao tác trên SPSS, bảng kết quả SPSS tính trực tiếp từ [`Bộ dữ liệu/`](Bộ%20dữ%20liệu/) và phân tích kết luận.
+Xem danh mục đầy đủ tại **[Giải thực hành/README.md](Giải%20thực%20hành/README.md)** — gồm **14 thư mục lời giải riêng** cho từng đề trong [`Đề Bài Thực Hành/`](Đề%20Bài%20Thực%20Hành/), trình bày chi tiết các bước thao tác trên SPSS, bảng kết quả SPSS tính trực tiếp từ [`Bộ dữ liệu/`](Bộ%20dữ%20liệu/) và phân tích kết luận.
 
 ## Cách sử dụng
 

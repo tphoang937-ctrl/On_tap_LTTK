@@ -42,4 +42,4 @@ aliases: ["Đề 01"]
   - Hút ít: chênh lệch nhỏ, nghiêng nhẹ về huyết áp thấp ($8 > 5{,}9$) và cao ($16 > 14{,}3$).
   - Linear-by-Linear có `Sig. = .000`: hút thuốc càng nhiều thì huyết áp càng có xu hướng cao.
 
-Related: [Đề thi 02](de-thi-02.md) · [Cấu trúc đề thi](../Tổng%20quan/tq-cau-truc-de-thi.md)
+Related: [Bài học điền vào chỗ trống (Đề 01)](bai-hoc-dien-cho-trong-de-01.md) · [Đề thi 02](de-thi-02.md) · [Cấu trúc đề thi](../Tổng%20quan/tq-cau-truc-de-thi.md)

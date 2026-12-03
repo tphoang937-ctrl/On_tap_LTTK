@@ -15,6 +15,7 @@ Học phần 858006, ĐH Sài Gòn. Thi tự luận 90 phút, đọc và phân t
 - [Quy trình kiểm định giả thuyết 4 bước](Tổng%20quan/tq-quy-trinh-kiem-dinh-4-buoc.md): dùng cho mọi ý c
 - [Bảng công thức cho ý b](Tổng%20quan/tq-bang-cong-thuc.md): dùng cho mọi ý b
 - [Phân bổ thời gian và mẹo làm bài](Tổng%20quan/tq-phan-bo-thoi-gian-va-meo.md): phân bổ thời gian và các bẫy hay gặp
+- [Sơ đồ Pipeline xử lý bộ dữ liệu từ đầu](Tổng%20quan/tq-so-do-pipeline-xu-ly-du-lieu.md): cây rẽ nhánh chọn công cụ từ 9 dạng bài + giải thích tại sao dùng
 
 ## 2. Dạng bài (theo mức ưu tiên)
 
@@ -48,7 +49,7 @@ Học phần 858006, ĐH Sài Gòn. Thi tự luận 90 phút, đọc và phân t
 
 ## 4. Đề thi
 
-- [Đề thi 01 (HK1 2024–2025) – Tóm tắt và đáp án chính](Đề%20thi/de-thi-01.md): Binomial, One-Sample, Paired, Chi-Square và [đề thi đầy đủ](Đề%20thi/de-01.pdf)
+- [Đề thi 01 (HK1 2024–2025) – Tóm tắt và đáp án chính](Đề%20thi/de-thi-01.md): Binomial, One-Sample, Paired, Chi-Square, [đề thi đầy đủ](Đề%20thi/de-01.pdf) và [bài học điền vào chỗ trống](Đề%20thi/bai-hoc-dien-cho-trong-de-01.md)
 - [Đề thi 02 (HK1 2024–2025) – Tóm tắt và đáp án chính](Đề%20thi/de-thi-02.md): Independent + Levene, One-Sample, Paired, Chi-Square và [đề thi đầy đủ](Đề%20thi/de-02.pdf)
 
 ## 5. Bài thực hành SPSS (Đề bài & Lời giải)

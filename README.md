@@ -20,7 +20,7 @@ Mở **[INDEX.md](INDEX.md)** để xem toàn bộ Bản đồ ôn thi (MOC) v�
 ```text
 On_tap_LTTK/
 ├── INDEX.md            # Bản đồ ôn thi (MOC) liệt kê toàn bộ ghi chú
-├── Tổng quan/          # 5 bài: cấu trúc đề, khung ý a/b/c, quy trình 4 bước, công thức, mẹo thi
+├── Tổng quan/          # 6 bài: cấu trúc đề, khung ý a/b/c, quy trình 4 bước, công thức, mẹo thi, sơ đồ pipeline
 ├── Dạng bài/           # 10 bài: hướng dẫn từng phép kiểm định và phân tích SPSS
 ├── Chỉ số/             # 14 bài: giải thích chi tiết từng chỉ số trong bảng kết quả SPSS
 ├── Đề thi/             # Đề thi gốc (PDF) và bản tóm tắt đáp án Đề 01, Đề 02 (HK1 2024–2025)

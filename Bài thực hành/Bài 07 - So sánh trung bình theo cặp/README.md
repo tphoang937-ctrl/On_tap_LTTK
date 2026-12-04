@@ -8,9 +8,9 @@ tags: [lttk, thuc-hanh, spss, paired-t]
 
 ## 1. Đề bài & Dữ liệu
 
-- **Ảnh đề gốc:** [de-bai.jpg](de-bai.jpg)
+- **Ảnh đề gốc:** [Đề bài.jpg](Đề%20bài.jpg)
 
-![Đề bài](de-bai.jpg)
+![Đề bài](Đề%20bài.jpg)
 - **Tệp dữ liệu:** [`VD3-SV dong hoc phi.sav`](../../Bộ%20dữ%20liệu/VD3-SV%20dong%20hoc%20phi.sav) ($N = 59$ cặp quan sát)
 - **Biến sử dụng:**
   - `OLD` (*Quy trình cũ*, thang điểm $1\text{–}10$)
@@ -85,4 +85,4 @@ tags: [lttk, thuc-hanh, spss, paired-t]
    - $\mathrm{Sig.\ (1\text{-}tailed)} = \frac{\mathrm{Sig.\ (2\text{-}tailed)}}{2} < 0{,}001 < 0{,}05$.
 3. **Quyết định & Kết luận:** Bác bỏ $H_0$. Ở mức ý nghĩa $5\%$, **việc cải tiến quy trình đóng học phí mang lại hiệu quả tích cực**: điểm hài lòng trung bình tăng từ $7{,}29$ lên $8{,}19$ điểm (tăng trung bình $0{,}90$ điểm; với độ tin cậy $95\%$, mức tăng nằm trong khoảng $0{,}53$ đến $1{,}26$ điểm).
 
-Related: [Paired-Samples T Test](../../Dạng%20bài/db-06-paired-t-test.md) · [Mean Difference](../../Chỉ%20số/cs-mean-difference.md) · [Quy trình 4 bước](../../Tổng%20quan/tq-quy-trinh-kiem-dinh-4-buoc.md)
+Related: [Paired-Samples T Test](../../Dạng%20bài/Dạng%2006%20-%20So%20sánh%20hai%20trung%20bình%20theo%20cặp%20Paired-Samples%20T%20Test.md) · [Mean Difference](../../Chỉ%20số/05%20-%20Mean%20Difference%20-%20Chênh%20lệch%20trung%20bình.md) · [Quy trình 4 bước](../../Tổng%20quan/03%20-%20Quy%20trình%20kiểm%20định%204%20bước.md)

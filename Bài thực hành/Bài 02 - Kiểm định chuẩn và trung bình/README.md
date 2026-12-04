@@ -8,9 +8,9 @@ tags: [lttk, thuc-hanh, spss, shapiro-wilk, one-sample-t]
 
 ## 1. Đề bài & Dữ liệu
 
-- **Ảnh đề gốc:** [de-bai.jpg](de-bai.jpg)
+- **Ảnh đề gốc:** [Đề bài.jpg](Đề%20bài.jpg)
 
-![Đề bài](de-bai.jpg)
+![Đề bài](Đề%20bài.jpg)
 - **Tệp dữ liệu:** [`VD1.Thoi gian cho.sav`](../../Bộ%20dữ%20liệu/VD1.Thoi%20gian%20cho.sav) ($N = 100$)
 - **Biến sử dụng:** `Thoigiancho` (*Thời gian chờ*, đơn vị: giây)
 - **Yêu cầu:**
@@ -96,4 +96,4 @@ tags: [lttk, thuc-hanh, spss, shapiro-wilk, one-sample-t]
    - $\mathrm{Sig.\ (2\text{-}tailed)} < 0{,}001 < 0{,}05$ (đồng thời khoảng tin cậy $95\%$ của chênh lệch là $(9{,}69;\; 18{,}71)$ không chứa $0$).
 4. **Quyết định & Kết luận:** Bác bỏ $H_0$. Ở mức ý nghĩa $5\%$, **số liệu báo cáo $30$ giây là không đáng tin**; thời gian chờ trung bình thực tế dài hơn đáng kể (trung bình mẫu $44{,}20$ giây, cao hơn báo cáo khoảng $14{,}20$ giây). *(Kiểm tra chéo bằng One-Sample Wilcoxon Signed-Rank Test với trung vị $30$ cũng cho $p < 0{,}001$, đồng nhất kết luận.)*
 
-Related: [Shapiro-Wilk](../../Dạng%20bài/db-03-shapiro-wilk.md) · [One-Sample T Test](../../Dạng%20bài/db-02-one-sample-t-test.md) · [Quy trình 4 bước](../../Tổng%20quan/tq-quy-trinh-kiem-dinh-4-buoc.md)
+Related: [Shapiro-Wilk](../../Dạng%20bài/Dạng%2003%20-%20Kiểm%20định%20phân%20phối%20chuẩn%20Shapiro-Wilk.md) · [One-Sample T Test](../../Dạng%20bài/Dạng%2002%20-%20Kiểm%20định%20trung%20bình%20một%20mẫu%20One-Sample%20T%20Test.md) · [Quy trình 4 bước](../../Tổng%20quan/03%20-%20Quy%20trình%20kiểm%20định%204%20bước.md)

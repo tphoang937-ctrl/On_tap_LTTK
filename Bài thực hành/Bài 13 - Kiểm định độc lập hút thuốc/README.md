@@ -8,9 +8,9 @@ tags: [lttk, thuc-hanh, spss, chi-square, crosstabs]
 
 ## 1. Đề bài & Dữ liệu
 
-- **Ảnh đề gốc:** [de-bai.jpg](de-bai.jpg)
+- **Ảnh đề gốc:** [Đề bài.jpg](Đề%20bài.jpg)
 
-![Đề bài](de-bai.jpg)
+![Đề bài](Đề%20bài.jpg)
 - **Tệp dữ liệu:** [`VD7-Hut thuoc la.sav`](../../Bộ%20dữ%20liệu/VD7-Hut%20thuoc%20la.sav) ($N = 200$ quan sát sơ cấp; tương đương tệp tần số [`VD7-Hut thuoc la - Tan so.sav`](../../Bộ%20dữ%20liệu/VD7-Hut%20thuoc%20la%20-%20Tan%20so.sav))
 - **Biến sử dụng:**
   - `Hutthuocla`: `0 = Không hút thuốc lá`, `1 = Hút ít`, `2 = Hút thường xuyên`
@@ -99,4 +99,4 @@ So sánh tần số quan sát (**Count**) với tần số kỳ vọng (**Expect
   - Huyết áp bình thường giảm mạnh, chưa bằng một nửa kỳ vọng ($8 < 17{,}5$; chỉ còn $22{,}9\%$).
 - **Xu hướng tuyến tính:** Dòng **Linear-by-Linear Association** $= 9{,}578$, $\mathrm{Sig.} = 0{,}002 < 0{,}05$ khẳng định xu hướng có thứ bậc: **mức độ hút thuốc càng tăng thì tỉ lệ bị cao huyết áp càng tăng mạnh** (từ $25{,}6\% \to 40{,}0\% \to 65{,}7\%$) và tỉ lệ huyết áp bình thường càng giảm (từ $60{,}8\% \to 40{,}0\% \to 22{,}9\%$).
 
-Related: [Chi-Square / Crosstabs](../../Dạng%20bài/db-09-chi-square.md) · [Count và Expected Count](../../Chỉ%20số/cs-count-expected-count.md) · [Bảng Chi-Square Tests](../../Chỉ%20số/cs-bang-chi-square-tests.md)
+Related: [Chi-Square / Crosstabs](../../Dạng%20bài/Dạng%2009%20-%20Kiểm%20định%20độc%20lập%20Crosstabs%20và%20Chi-Square.md) · [Count và Expected Count](../../Chỉ%20số/12%20-%20Count%20và%20Expected%20Count.md) · [Bảng Chi-Square Tests](../../Chỉ%20số/13%20-%20Bảng%20Chi-Square%20Tests.md)

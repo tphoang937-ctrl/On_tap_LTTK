@@ -8,9 +8,9 @@ tags: [lttk, thuc-hanh, spss, shapiro-wilk, mann-whitney, phi-tham-so]
 
 ## 1. Đề bài & Dữ liệu
 
-- **Ảnh đề gốc:** [de-bai.jpg](de-bai.jpg)
+- **Ảnh đề gốc:** [Đề bài.jpg](Đề%20bài.jpg)
 
-![Đề bài](de-bai.jpg)
+![Đề bài](Đề%20bài.jpg)
 - **Tệp dữ liệu:** [`VD1.Thoi gian cho-C12.sav`](../../Bộ%20dữ%20liệu/VD1.Thoi%20gian%20cho-C12.sav) ($N = 100$)
 - **Biến sử dụng:**
   - `Thoigiancho` (*Thời gian chờ*, đơn vị: giây)
@@ -113,4 +113,4 @@ tags: [lttk, thuc-hanh, spss, shapiro-wilk, mann-whitney, phi-tham-so]
    - $U = 1182{,}500$, $Z = -0{,}439$, $\mathrm{Asymp.\ Sig.\ (2\text{-}tailed)} = 0{,}660 > 0{,}05$.
 3. **Quyết định & Kết luận:** Chưa đủ cơ sở bác bỏ $H_0$. Ở mức ý nghĩa $5\%$, **thời gian chờ của khách hàng ở ca ngày và ca tối không có sự khác biệt có ý nghĩa thống kê** (có thể xem như giống nhau).
 
-Related: [Shapiro-Wilk](../../Dạng%20bài/db-03-shapiro-wilk.md) · [Phi tham số về trung vị](../../Dạng%20bài/db-07-phi-tham-so-trung-vi.md) · [Bài 05 (Independent T)](../Bài%2005%20-%20So%20sánh%20hai%20trung%20bình%20độc%20lập/README.md)
+Related: [Shapiro-Wilk](../../Dạng%20bài/Dạng%2003%20-%20Kiểm%20định%20phân%20phối%20chuẩn%20Shapiro-Wilk.md) · [Phi tham số về trung vị](../../Dạng%20bài/Dạng%2007%20-%20Kiểm%20định%20phi%20tham%20số%20về%20trung%20vị.md) · [Bài 05 (Independent T)](../Bài%2005%20-%20So%20sánh%20hai%20trung%20bình%20độc%20lập/README.md)

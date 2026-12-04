@@ -8,9 +8,9 @@ tags: [lttk, thuc-hanh, spss, chi-square, crosstabs, ti-le]
 
 ## 1. Đề bài & Dữ liệu
 
-- **Ảnh đề gốc:** [de-bai.jpg](de-bai.jpg)
+- **Ảnh đề gốc:** [Đề bài.jpg](Đề%20bài.jpg)
 
-![Đề bài](de-bai.jpg)
+![Đề bài](Đề%20bài.jpg)
 - **Tệp dữ liệu:** [`VD1.Thoi gian cho-C12.sav`](../../Bộ%20dữ%20liệu/VD1.Thoi%20gian%20cho-C12.sav) ($N = 100$)
 - **Biến sử dụng:**
   - `CaLV`: `1 = Ca ngày (từ 8h–15h)`, `2 = Ca tối (từ 15h–22h)` *(đề gọi là "ca sáng và ca tối")*
@@ -107,4 +107,4 @@ tags: [lttk, thuc-hanh, spss, chi-square, crosstabs, ti-le]
    - $\chi^2_{\text{Pearson}} = 0{,}061$ (tương đương $Z = -0{,}247$, $Z^2 = 0{,}061$), $\mathrm{df} = 1$, $\mathrm{Sig.} = 0{,}805 > 0{,}05$.
 4. **Quyết định & Kết luận:** Chưa đủ cơ sở bác bỏ $H_0$. Ở mức ý nghĩa $5\%$, **tỉ lệ khách hàng phải chờ đáng kể ở ca sáng/ngày ($29{,}8\%$) và ca tối ($32{,}1\%$) không có sự khác biệt có ý nghĩa thống kê** (có thể xem như bằng nhau).
 
-Related: [Chi-Square / Crosstabs](../../Dạng%20bài/db-09-chi-square.md) · [Bảng Chi-Square Tests](../../Chỉ%20số/cs-bang-chi-square-tests.md) · [Bài 11 (Binomial)](../Bài%2011%20-%20Kiểm%20định%20tỉ%20lệ%20chờ%20đáng%20kể/README.md)
+Related: [Chi-Square / Crosstabs](../../Dạng%20bài/Dạng%2009%20-%20Kiểm%20định%20độc%20lập%20Crosstabs%20và%20Chi-Square.md) · [Bảng Chi-Square Tests](../../Chỉ%20số/13%20-%20Bảng%20Chi-Square%20Tests.md) · [Bài 11 (Binomial)](../Bài%2011%20-%20Kiểm%20định%20tỉ%20lệ%20chờ%20đáng%20kể/README.md)

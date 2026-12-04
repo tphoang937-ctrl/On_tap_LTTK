@@ -8,9 +8,9 @@ tags: [lttk, thuc-hanh, spss, one-sample-t, mot-phia]
 
 ## 1. Đề bài & Dữ liệu
 
-- **Ảnh đề gốc:** [de-bai.jpg](de-bai.jpg)
+- **Ảnh đề gốc:** [Đề bài.jpg](Đề%20bài.jpg)
 
-![Đề bài](de-bai.jpg)
+![Đề bài](Đề%20bài.jpg)
 - **Tệp dữ liệu:** [`VD2-OneSample-Data.sav`](../../Bộ%20dữ%20liệu/VD2-OneSample-Data.sav) ($N = 120$ sinh viên)
 - **Biến sử dụng:** `NGU` (*Thời gian ngủ*, đơn vị: phút)
 - **Yêu cầu (mức ý nghĩa $\alpha = 5\%$):**
@@ -94,4 +94,4 @@ tags: [lttk, thuc-hanh, spss, one-sample-t, mot-phia]
    - $p_{\text{1-tailed}} = \frac{0{,}020}{2} = 0{,}010 < 0{,}05$.
 3. **Quyết định & Kết luận:** Bác bỏ $H_0$. Ở mức ý nghĩa $5\%$, **ý kiến cho rằng sinh viên ngủ trung bình mỗi đêm nhiều hơn $400$ phút ($6$ giờ $40$ phút) cũng đáng tin** (trung bình mẫu $410{,}23$ phút nằm giữa khoảng $400$ và $420$ phút).
 
-Related: [One-Sample T Test](../../Dạng%20bài/db-02-one-sample-t-test.md) · [Quy trình 4 bước](../../Tổng%20quan/tq-quy-trinh-kiem-dinh-4-buoc.md)
+Related: [One-Sample T Test](../../Dạng%20bài/Dạng%2002%20-%20Kiểm%20định%20trung%20bình%20một%20mẫu%20One-Sample%20T%20Test.md) · [Quy trình 4 bước](../../Tổng%20quan/03%20-%20Quy%20trình%20kiểm%20định%204%20bước.md)

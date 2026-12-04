@@ -8,9 +8,9 @@ tags: [lttk, thuc-hanh, spss, binomial, ti-le]
 
 ## 1. Đề bài & Dữ liệu
 
-- **Ảnh đề gốc:** [de-bai.jpg](de-bai.jpg)
+- **Ảnh đề gốc:** [Đề bài.jpg](Đề%20bài.jpg)
 
-![Đề bài](de-bai.jpg)
+![Đề bài](Đề%20bài.jpg)
 - **Tệp dữ liệu:** [`VD5-Ti le gioi New.sav`](../../Bộ%20dữ%20liệu/VD5-Ti%20le%20gioi%20New.sav) ($N = 490$ sinh viên)
 - **Biến sử dụng:**
   - `GIOITINH`: `1 = Nam`, `2 = Nu` *(dòng đầu tiên trong tệp mang giá trị `1 = Nam`)*
@@ -117,4 +117,4 @@ Có **2 cách** thao tác đều cho cùng kết quả:
    - `Exact Sig. (1-tailed)` $= 0{,}006 < 0{,}05$.
 3. **Quyết định & Kết luận:** Bác bỏ $H_0$. Ở mức ý nghĩa $5\%$, **nhận định tỉ lệ sinh viên hài lòng với chất lượng dịch vụ lớn hơn $40\%$ là có cơ sở**.
 
-Related: [Binomial Test](../../Dạng%20bài/db-10-binomial-test.md) · [Observed / Test Prop.](../../Chỉ%20số/cs-observed-test-prop.md) · [Quy trình 4 bước](../../Tổng%20quan/tq-quy-trinh-kiem-dinh-4-buoc.md)
+Related: [Binomial Test](../../Dạng%20bài/Dạng%2010%20-%20Kiểm%20định%20tỉ%20lệ%20Binomial%20Test.md) · [Observed / Test Prop.](../../Chỉ%20số/14%20-%20Binomial%20-%20Observed%20và%20Test%20Prop.md) · [Quy trình 4 bước](../../Tổng%20quan/03%20-%20Quy%20trình%20kiểm%20định%204%20bước.md)

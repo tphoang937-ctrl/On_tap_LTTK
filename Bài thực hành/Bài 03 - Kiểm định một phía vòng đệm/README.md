@@ -8,9 +8,9 @@ tags: [lttk, thuc-hanh, spss, one-sample-t, mot-phia]
 
 ## 1. Đề bài & Dữ liệu
 
-- **Ảnh đề gốc:** [de-bai.jpg](de-bai.jpg)
+- **Ảnh đề gốc:** [Đề bài.jpg](Đề%20bài.jpg)
 
-![Đề bài](de-bai.jpg)
+![Đề bài](Đề%20bài.jpg)
 - **Tệp dữ liệu:** [`Data-OneSample.sav`](../../Bộ%20dữ%20liệu/Data-OneSample.sav) ($N = 144$, biến `DK_MM` – *Đường kính trong của vòng đệm (mm)*)
 - **Yêu cầu (mức ý nghĩa $\alpha = 5\%$):**
   - **a.** Bộ phận lắp ráp nghi ngờ đường kính trong trung bình **nhỏ hơn** $20\text{ mm}$. Dữ liệu có phản ánh đúng nhận định này không?
@@ -89,4 +89,4 @@ tags: [lttk, thuc-hanh, spss, one-sample-t, mot-phia]
    - $p_{\text{phải}} = \frac{\mathrm{Sig.\ (2\text{-}tailed)}}{2} = \frac{0{,}058}{2} = 0{,}029 < 0{,}05$.
 3. **Quyết định & Kết luận:** Bác bỏ $H_0$. Ở mức ý nghĩa $5\%$, **dữ liệu phản ánh đúng nghi ngờ của bộ phận gia công**: đường kính trong trung bình của vòng đệm lớn hơn $20\text{ mm}$ (trung bình mẫu $20{,}0193\text{ mm}$, cao hơn thiết kế $0{,}0193\text{ mm}$).
 
-Related: [One-Sample T Test](../../Dạng%20bài/db-02-one-sample-t-test.md) · [Quy trình 4 bước](../../Tổng%20quan/tq-quy-trinh-kiem-dinh-4-buoc.md) · [Sig. (P-value)](../../Chỉ%20số/cs-sig-p-value.md)
+Related: [One-Sample T Test](../../Dạng%20bài/Dạng%2002%20-%20Kiểm%20định%20trung%20bình%20một%20mẫu%20One-Sample%20T%20Test.md) · [Quy trình 4 bước](../../Tổng%20quan/03%20-%20Quy%20trình%20kiểm%20định%204%20bước.md) · [Sig. (P-value)](../../Chỉ%20số/09%20-%20Sig%20-%20P-value.md)

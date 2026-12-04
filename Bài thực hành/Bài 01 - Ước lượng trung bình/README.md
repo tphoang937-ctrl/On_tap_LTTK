@@ -8,9 +8,9 @@ tags: [lttk, thuc-hanh, spss, uoc-luong]
 
 ## 1. Đề bài & Dữ liệu
 
-- **Ảnh đề gốc:** [de-bai.jpg](de-bai.jpg)
+- **Ảnh đề gốc:** [Đề bài.jpg](Đề%20bài.jpg)
 
-![Đề bài](de-bai.jpg)
+![Đề bài](Đề%20bài.jpg)
 - **Tệp dữ liệu:** [`VD1.Thoi gian cho.sav`](../../Bộ%20dữ%20liệu/VD1.Thoi%20gian%20cho.sav) ($N = 100$)
 - **Biến sử dụng:** `Thoigiancho` (*Thời gian chờ*, đơn vị: giây)
 - **Yêu cầu:**
@@ -102,4 +102,4 @@ tags: [lttk, thuc-hanh, spss, uoc-luong]
   - **a.** Với độ tin cậy $95\%$, thời gian chờ trung bình của một lượt khách hàng nằm trong khoảng từ **$39{,}69$ giây đến $48{,}71$ giây**.
   - **b.** Với độ tin cậy $99\%$, thời gian chờ trung bình của một lượt khách hàng nằm trong khoảng từ **$38{,}23$ giây đến $50{,}17$ giây** (khoảng rộng hơn so với mức $95\%$ do độ tin cậy tăng).
 
-Related: [Thống kê mô tả](../../Dạng%20bài/db-01-thong-ke-mo-ta.md) · [Khoảng tin cậy 95%](../../Chỉ%20số/cs-khoang-tin-cay-95.md) · [Bảng công thức](../../Tổng%20quan/tq-bang-cong-thuc.md)
+Related: [Thống kê mô tả](../../Dạng%20bài/Dạng%2001%20-%20Thống%20kê%20mô%20tả%20Descriptives.md) · [Khoảng tin cậy 95%](../../Chỉ%20số/10%20-%20Khoảng%20tin%20cậy%2095%20phần%20trăm.md) · [Bảng công thức](../../Tổng%20quan/04%20-%20Bảng%20công%20thức%20cho%20ý%20b.md)

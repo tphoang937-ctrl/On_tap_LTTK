@@ -8,9 +8,9 @@ tags: [lttk, thuc-hanh, spss, independent-t, levene]
 
 ## 1. Đề bài & Dữ liệu
 
-- **Ảnh đề gốc:** [de-bai.jpg](de-bai.jpg)
+- **Ảnh đề gốc:** [Đề bài.jpg](Đề%20bài.jpg)
 
-![Đề bài](de-bai.jpg)
+![Đề bài](Đề%20bài.jpg)
 - **Tệp dữ liệu:**
   - Ý a: [`VD1.Thoi gian cho-C12.sav`](../../Bộ%20dữ%20liệu/VD1.Thoi%20gian%20cho-C12.sav) ($N = 100$; `CaLV`: `1 = Ca ngày (từ 8h–15h)`, `2 = Ca tối (từ 15h–22h)`)
   - Ý b: [`VD1.Thoi gian cho-BaCa.sav`](../../Bộ%20dữ%20liệu/VD1.Thoi%20gian%20cho-BaCa.sav) ($N = 100$; `CaLV`: `1 = Ca sáng`, `2 = Ca chiều`, `3 = Ca tối`)
@@ -105,4 +105,4 @@ tags: [lttk, thuc-hanh, spss, independent-t, levene]
    - $t = 0{,}051$, $\mathrm{df} = 55$, $\mathrm{Sig.\ (2\text{-}tailed)} = 0{,}959 > 0{,}05$ (khoảng tin cậy $95\%$: $(-10{,}399;\; 10{,}945)$ chứa $0$).
 4. **Quyết định & Kết luận:** Chưa đủ cơ sở bác bỏ $H_0$. Ở mức ý nghĩa $5\%$, **chưa có sự khác biệt có ý nghĩa thống kê giữa thời gian chờ trung bình của ca sáng ($37{,}69$ giây) và ca chiều ($37{,}42$ giây)** — không thể kết luận ca nào có thời gian chờ trung bình lớn hơn.
 
-Related: [Independent-Samples T Test](../../Dạng%20bài/db-05-independent-t-test.md) · [Levene](../../Dạng%20bài/db-04-levene-test.md) · [Quy trình 4 bước](../../Tổng%20quan/tq-quy-trinh-kiem-dinh-4-buoc.md)
+Related: [Independent-Samples T Test](../../Dạng%20bài/Dạng%2005%20-%20So%20sánh%20hai%20trung%20bình%20độc%20lập%20Independent-Samples%20T%20Test.md) · [Levene](../../Dạng%20bài/Dạng%2004%20-%20Kiểm%20định%20đồng%20nhất%20phương%20sai%20Levene.md) · [Quy trình 4 bước](../../Tổng%20quan/03%20-%20Quy%20trình%20kiểm%20định%204%20bước.md)

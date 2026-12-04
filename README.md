@@ -10,10 +10,10 @@ Mở **[INDEX.md](INDEX.md)** để xem toàn bộ Bản đồ ôn thi (MOC) v�
 
 ### Lộ trình ôn tập gợi ý
 
-1. **Nắm khung đề thi:** Đọc [Cấu trúc đề thi](Tổng%20quan/tq-cau-truc-de-thi.md), [Ba dạng yêu cầu cốt lõi (ý a, b, c)](Tổng%20quan/tq-ba-dang-yeu-cau.md), [Quy trình kiểm định 4 bước](Tổng%20quan/tq-quy-trinh-kiem-dinh-4-buoc.md) và [Bảng công thức](Tổng%20quan/tq-bang-cong-thuc.md).
+1. **Nắm khung đề thi:** Đọc [Cấu trúc đề thi](Tổng%20quan/01%20-%20Cấu%20trúc%20đề%20thi.md), [Ba dạng yêu cầu cốt lõi (ý a, b, c)](Tổng%20quan/02%20-%20Ba%20dạng%20yêu%20cầu%20cốt%20lõi.md), [Quy trình kiểm định 4 bước](Tổng%20quan/03%20-%20Quy%20trình%20kiểm%20định%204%20bước.md) và [Bảng công thức](Tổng%20quan/04%20-%20Bảng%20công%20thức%20cho%20ý%20b.md).
 2. **Học kỹ các dạng bài trọng tâm (`★★★`):** Ưu tiên 6 phép kiểm định xuất hiện trực tiếp trong đề thi gần đây.
 3. **Tra cứu chỉ số SPSS:** Ôn cách giải thích từng cột/chỉ số cho ý `a` trong thư mục [`Chỉ số/`](Chỉ%20số/).
-4. **Luyện đề và rà bẫy:** Tự giải 2 đề thi thật trong [`Đề thi/`](Đề%20thi/) rồi đối chiếu đáp án cùng [Phân bổ thời gian và mẹo làm bài](Tổng%20quan/tq-phan-bo-thoi-gian-va-meo.md).
+4. **Luyện đề và rà bẫy:** Tự giải 2 đề thi thật trong [`Đề thi/`](Đề%20thi/) rồi đối chiếu đáp án cùng [Phân bổ thời gian và mẹo làm bài](Tổng%20quan/05%20-%20Phân%20bổ%20thời%20gian%20và%20mẹo%20làm%20bài.md).
 
 ## Cấu trúc thư mục
 
@@ -35,26 +35,26 @@ On_tap_LTTK/
 
 | Dạng bài | Mục đích sử dụng |
 |---|---|
-| [One-Sample T Test](Dạng%20bài/db-02-one-sample-t-test.md) | So sánh trung bình một mẫu với một giá trị báo cáo ($\mu_0$) |
-| [Levene's Test](Dạng%20bài/db-04-levene-test.md) | Kiểm định đồng nhất phương sai để chọn hàng số liệu |
-| [Independent-Samples T Test](Dạng%20bài/db-05-independent-t-test.md) | So sánh trung bình của hai nhóm độc lập |
-| [Paired-Samples T Test](Dạng%20bài/db-06-paired-t-test.md) | So sánh trung bình theo cặp (cùng đối tượng, trước – sau) |
-| [Crosstabs / Chi-Square](Dạng%20bài/db-09-chi-square.md) | Kiểm định tính độc lập giữa hai biến định tính |
-| [Binomial Test](Dạng%20bài/db-10-binomial-test.md) | Kiểm định một tỉ lệ công bố |
+| [One-Sample T Test](Dạng%20bài/Dạng%2002%20-%20Kiểm%20định%20trung%20bình%20một%20mẫu%20One-Sample%20T%20Test.md) | So sánh trung bình một mẫu với một giá trị báo cáo ($\mu_0$) |
+| [Levene's Test](Dạng%20bài/Dạng%2004%20-%20Kiểm%20định%20đồng%20nhất%20phương%20sai%20Levene.md) | Kiểm định đồng nhất phương sai để chọn hàng số liệu |
+| [Independent-Samples T Test](Dạng%20bài/Dạng%2005%20-%20So%20sánh%20hai%20trung%20bình%20độc%20lập%20Independent-Samples%20T%20Test.md) | So sánh trung bình của hai nhóm độc lập |
+| [Paired-Samples T Test](Dạng%20bài/Dạng%2006%20-%20So%20sánh%20hai%20trung%20bình%20theo%20cặp%20Paired-Samples%20T%20Test.md) | So sánh trung bình theo cặp (cùng đối tượng, trước – sau) |
+| [Crosstabs / Chi-Square](Dạng%20bài/Dạng%2009%20-%20Kiểm%20định%20độc%20lập%20Crosstabs%20và%20Chi-Square.md) | Kiểm định tính độc lập giữa hai biến định tính |
+| [Binomial Test](Dạng%20bài/Dạng%2010%20-%20Kiểm%20định%20tỉ%20lệ%20Binomial%20Test.md) | Kiểm định một tỉ lệ công bố |
 
 ### Bổ trợ & mở rộng (`★★` / `★`)
 
-- [Thống kê mô tả theo nhóm (Descriptives)](Dạng%20bài/db-01-thong-ke-mo-ta.md) `★★`
-- [Kiểm định phân phối chuẩn (Shapiro-Wilk)](Dạng%20bài/db-03-shapiro-wilk.md) `★★`
-- [ANOVA một nhân tố và Post Hoc Tukey](Dạng%20bài/db-08-anova-tukey.md) `★★`
-- [Kiểm định phi tham số về trung vị](Dạng%20bài/db-07-phi-tham-so-trung-vi.md) `★`
+- [Thống kê mô tả theo nhóm (Descriptives)](Dạng%20bài/Dạng%2001%20-%20Thống%20kê%20mô%20tả%20Descriptives.md) `★★`
+- [Kiểm định phân phối chuẩn (Shapiro-Wilk)](Dạng%20bài/Dạng%2003%20-%20Kiểm%20định%20phân%20phối%20chuẩn%20Shapiro-Wilk.md) `★★`
+- [ANOVA một nhân tố và Post Hoc Tukey](Dạng%20bài/Dạng%2008%20-%20ANOVA%20một%20nhân%20tố%20và%20Post%20Hoc%20Tukey.md) `★★`
+- [Kiểm định phi tham số về trung vị](Dạng%20bài/Dạng%2007%20-%20Kiểm%20định%20phi%20tham%20số%20về%20trung%20vị.md) `★`
 
 ## Đề thi tham khảo (HK1 2024–2025)
 
 | Đề thi | Nội dung chính | Tóm tắt & đáp án | Đề gốc |
 |---|---|---|---|
-| **Đề 01** | Binomial, One-Sample T, Paired-Samples T, Chi-Square | [de-thi-01.md](Đề%20thi/de-thi-01.md) | [de-01.pdf](Đề%20thi/de-01.pdf) |
-| **Đề 02** | Independent-Samples T + Levene, One-Sample T, Paired-Samples T, Chi-Square | [de-thi-02.md](Đề%20thi/de-thi-02.md) | [de-02.pdf](Đề%20thi/de-02.pdf) |
+| **Đề 01** | Binomial, One-Sample T, Paired-Samples T, Chi-Square | [Đề 01 - Giải chi tiết.md](Đề%20thi/Đề%2001%20-%20Giải%20chi%20tiết.md) | [Đề 01 - Đề gốc.pdf](Đề%20thi/Đề%2001%20-%20Đề%20gốc.pdf) |
+| **Đề 02** | Independent-Samples T + Levene, One-Sample T, Paired-Samples T, Chi-Square | [Đề 02 - Giải chi tiết.md](Đề%20thi/Đề%2002%20-%20Giải%20chi%20tiết.md) | [Đề 02 - Đề gốc.pdf](Đề%20thi/Đề%2002%20-%20Đề%20gốc.pdf) |
 
 ## Bài thực hành SPSS (Đề bài & Lời giải)
 

@@ -8,9 +8,9 @@ tags: [lttk, thuc-hanh, spss, chi-square, crosstabs, weight-cases]
 
 ## 1. Đề bài & Dữ liệu
 
-- **Ảnh đề gốc:** [de-bai.jpg](de-bai.jpg)
+- **Ảnh đề gốc:** [Đề bài.jpg](Đề%20bài.jpg)
 
-![Đề bài](de-bai.jpg)
+![Đề bài](Đề%20bài.jpg)
 - **Tệp dữ liệu:** [`VD8-San xuat binh gom - Tan so.sav`](../../Bộ%20dữ%20liệu/VD8-San%20xuat%20binh%20gom%20-%20Tan%20so.sav) ($9$ dòng tần số, tổng $N = 300$ công nhân)
 - **Biến sử dụng:**
   - `Calamviec`: `1 = Ca sáng`, `2 = Ca chiều`, `3 = Ca tối`
@@ -106,4 +106,4 @@ So sánh **Count vs Expected Count** và **% within Ca làm việc** (cùng xu h
 
 **Kết luận:** **Ca sáng** là ca làm việc có **năng suất cao nhất** (có tới $82{,}0\%$ công nhân đạt từ $20$ bình trở lên và $36{,}0\%$ đạt trên $30$ bình), năng suất giảm dần từ **Ca sáng → Ca chiều → Ca tối**.
 
-Related: [Chi-Square / Crosstabs](../../Dạng%20bài/db-09-chi-square.md) · [Count và Expected Count](../../Chỉ%20số/cs-count-expected-count.md) · [Bài 13 (Hút thuốc & Huyết áp)](../Bài%2013%20-%20Kiểm%20định%20độc%20lập%20hút%20thuốc/README.md)
+Related: [Chi-Square / Crosstabs](../../Dạng%20bài/Dạng%2009%20-%20Kiểm%20định%20độc%20lập%20Crosstabs%20và%20Chi-Square.md) · [Count và Expected Count](../../Chỉ%20số/12%20-%20Count%20và%20Expected%20Count.md) · [Bài 13 (Hút thuốc & Huyết áp)](../Bài%2013%20-%20Kiểm%20định%20độc%20lập%20hút%20thuốc/README.md)

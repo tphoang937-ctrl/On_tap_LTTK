@@ -8,10 +8,10 @@ tags: [lttk, thuc-hanh, spss, shapiro-wilk, levene, anova, tukey]
 
 ## 1. Đề bài & Dữ liệu
 
-- **Ảnh đề gốc:** [Phần 1 (ý a, b)](de-bai-1.jpg) · [Phần 2 (ý c, d)](de-bai-2.jpg)
+- **Ảnh đề gốc:** [Phần 1 (ý a, b)](Đề%20bài%20-%20Phần%201.jpg) · [Phần 2 (ý c, d)](Đề%20bài%20-%20Phần%202.jpg)
 
-![Đề bài phần 1](de-bai-1.jpg)
-![Đề bài phần 2](de-bai-2.jpg)
+![Đề bài phần 1](Đề%20bài%20-%20Phần%201.jpg)
+![Đề bài phần 2](Đề%20bài%20-%20Phần%202.jpg)
 - **Tệp dữ liệu:** [`VD3-ANOVA-Data.sav`](../../Bộ%20dữ%20liệu/VD3-ANOVA-Data.sav) ($N = 122$ thửa ruộng: $40$ thửa Giống A, $44$ thửa Giống B, $38$ thửa Giống C)
 - **Biến sử dụng:**
   - `NSUAT` (*Năng suất (tạ/ha)*)
@@ -144,4 +144,4 @@ Dựa vào bảng **Multiple Comparisons (Tukey HSD)** và **Homogeneous Subsets
 - **Cặp còn lại (Giống A và Giống B):**
   - $\mathrm{MD}(A - B) = -1{,}462$ tạ/ha, $\mathrm{Sig.} = 0{,}305 > 0{,}05$ (95% CI: $(-3{,}809;\; 0{,}886)$ chứa $0$) → **chưa đủ cơ sở kết luận có sự khác biệt về năng suất trung bình giữa Giống A và Giống B** ở mức ý nghĩa $5\%$ (cả hai nằm chung **Subset 1**).
 
-Related: [Shapiro-Wilk](../../Dạng%20bài/db-03-shapiro-wilk.md) · [Levene](../../Dạng%20bài/db-04-levene-test.md) · [ANOVA và Tukey](../../Dạng%20bài/db-08-anova-tukey.md)
+Related: [Shapiro-Wilk](../../Dạng%20bài/Dạng%2003%20-%20Kiểm%20định%20phân%20phối%20chuẩn%20Shapiro-Wilk.md) · [Levene](../../Dạng%20bài/Dạng%2004%20-%20Kiểm%20định%20đồng%20nhất%20phương%20sai%20Levene.md) · [ANOVA và Tukey](../../Dạng%20bài/Dạng%2008%20-%20ANOVA%20một%20nhân%20tố%20và%20Post%20Hoc%20Tukey.md)

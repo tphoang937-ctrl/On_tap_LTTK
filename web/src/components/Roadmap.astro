@@ -1,0 +1,123 @@
+---
+// Trang lộ trình: các giai đoạn, danh sách mục có ô đánh dấu, thanh tiến độ.
+import { STAGES } from '../data/roadmap-resolved';
+---
+
+<div class="lt-roadmap not-content">
+  <div class="lt-overall">
+    <div class="lt-overall__row">
+      <strong>Tiến độ chung: <span data-overall-count>0</span>/<span data-overall-total>0</span> mục</strong>
+      <a class="lt-btn" data-continue href="#">Bắt đầu học →</a>
+    </div>
+    <div class="lt-bar" aria-hidden="true"><span data-overall-bar></span></div>
+  </div>
+
+  <ol class="lt-stages">
+    {
+      STAGES.map((stage) => (
+        <li class="lt-stage" id={stage.id} data-stage={stage.id}>
+          <header class="lt-stage__head">
+            <span class="lt-stage__num">{stage.index}</span>
+            <div>
+              <h2>{stage.title}</h2>
+              <p class="lt-stage__sub">
+                {stage.duration} · <span data-stage-count>0</span>/{stage.items.length} mục
+              </p>
+            </div>
+          </header>
+          <div class="lt-bar lt-bar--thin" aria-hidden="true">
+            <span data-stage-bar />
+          </div>
+          <p class="lt-stage__lock" data-stage-lock hidden>
+            Bạn đang học vượt: giai đoạn trước chưa hoàn thành (kể cả câu tự kiểm tra).
+          </p>
+          <p class="lt-stage__goal">
+            <strong>Mục tiêu:</strong> {stage.goal}
+          </p>
+          <ul class="lt-items">
+            {stage.items.map((item) => (
+              <li class="lt-item" data-item-url={item.url}>
+                <input type="checkbox" aria-label={`Đã học: ${item.title}`} data-check />
+                <a href={item.url}>{item.title}</a>
+                <span class={`lt-kind lt-kind--${item.kind}`}>{item.kindLabel}</span>
+              </li>
+            ))}
+          </ul>
+          <label class="lt-checkpoint">
+            <input type="checkbox" data-checkpoint={`checkpoint:${stage.id}`} />
+            <span>
+              <strong>Tự kiểm tra:</strong> {stage.checkpoint}
+            </span>
+          </label>
+        </li>
+      ))
+    }
+  </ol>
+
+  <p class="lt-reset">
+    Tiến độ được lưu trên trình duyệt này.
+    <button type="button" class="lt-link-btn" data-reset>Xoá toàn bộ tiến độ</button>
+  </p>
+</div>
+
+<script>
+  import { isDone, setDone, onProgress, resetAll } from '../scripts/progress';
+
+  const root = document.querySelector<HTMLElement>('.lt-roadmap')!;
+  const items = [...root.querySelectorAll<HTMLElement>('[data-item-url]')];
+
+  root.querySelectorAll<HTMLInputElement>('[data-check]').forEach((cb) => {
+    const url = cb.closest<HTMLElement>('[data-item-url]')!.dataset.itemUrl!;
+    cb.addEventListener('change', () => setDone(url, cb.checked));
+  });
+  root.querySelectorAll<HTMLInputElement>('[data-checkpoint]').forEach((cb) => {
+    cb.addEventListener('change', () => setDone(cb.dataset.checkpoint!, cb.checked));
+  });
+  root.querySelector('[data-reset]')!.addEventListener('click', () => {
+    if (confirm('Xoá toàn bộ tiến độ học trên trình duyệt này?')) resetAll();
+  });
+
+  const pct = (a: number, b: number) => `${b ? Math.round((a / b) * 100) : 0}%`;
+
+  onProgress(() => {
+    let total = 0;
+    let doneTotal = 0;
+    let prevComplete = true;
+    root.querySelectorAll<HTMLElement>('[data-stage]').forEach((stage) => {
+      const rows = [...stage.querySelectorAll<HTMLElement>('[data-item-url]')];
+      let done = 0;
+      rows.forEach((row) => {
+        const d = isDone(row.dataset.itemUrl!);
+        row.querySelector<HTMLInputElement>('[data-check]')!.checked = d;
+        row.classList.toggle('is-done', d);
+        if (d) done++;
+      });
+      const cp = stage.querySelector<HTMLInputElement>('[data-checkpoint]')!;
+      cp.checked = isDone(cp.dataset.checkpoint!);
+      const complete = done === rows.length && cp.checked;
+
+      stage.querySelector('[data-stage-count]')!.textContent = String(done);
+      stage.querySelector<HTMLElement>('[data-stage-bar]')!.style.width = pct(done, rows.length);
+      // Chỉ nhắc khi đã bắt đầu giai đoạn này mà giai đoạn trước chưa xong
+      stage.querySelector<HTMLElement>('[data-stage-lock]')!.hidden = prevComplete || done === 0;
+      stage.classList.toggle('is-complete', complete);
+      prevComplete = prevComplete && complete;
+      total += rows.length;
+      doneTotal += done;
+    });
+
+    root.querySelector('[data-overall-count]')!.textContent = String(doneTotal);
+    root.querySelector('[data-overall-total]')!.textContent = String(total);
+    root.querySelector<HTMLElement>('[data-overall-bar]')!.style.width = pct(doneTotal, total);
+
+    const next = items.find((row) => !isDone(row.dataset.itemUrl!));
+    const cont = root.querySelector<HTMLAnchorElement>('[data-continue]')!;
+    if (next) {
+      cont.href = next.dataset.itemUrl!;
+      cont.textContent = doneTotal ? 'Học tiếp →' : 'Bắt đầu học →';
+    } else {
+      cont.href = '#g6';
+      cont.textContent = 'Đã học hết 🎉';
+    }
+  });
+</script>

@@ -1,0 +1,39 @@
+---
+// Ô tiến độ ngắn cho trang chủ.
+import { FLAT } from '../data/roadmap-resolved';
+import { BASE } from '../../site.config.mjs';
+---
+
+<div class="lt-summary not-content" data-urls={JSON.stringify(FLAT.map((f) => f.item.url))}>
+  <div class="lt-overall__row">
+    <strong data-summary-text>Chưa bắt đầu · {FLAT.length} mục trong 7 giai đoạn</strong>
+    <a class="lt-btn" data-summary-continue href={FLAT[0]?.item.url}>Bắt đầu học →</a>
+  </div>
+  <div class="lt-bar" aria-hidden="true"><span data-summary-bar></span></div>
+  <p class="lt-summary__links">
+    <a href={`${BASE}/lo-trinh/`}>Xem toàn bộ lộ trình</a>
+  </p>
+</div>
+
+<script>
+  import { isDone, onProgress } from '../scripts/progress';
+
+  const el = document.querySelector<HTMLElement>('.lt-summary')!;
+  const urls: string[] = JSON.parse(el.dataset.urls!);
+  onProgress(() => {
+    const done = urls.filter(isDone).length;
+    const next = urls.find((u) => !isDone(u));
+    el.querySelector<HTMLElement>('[data-summary-bar]')!.style.width = `${Math.round((done / urls.length) * 100)}%`;
+    if (done) {
+      el.querySelector('[data-summary-text]')!.textContent = `Đã học ${done}/${urls.length} mục (${Math.round((done / urls.length) * 100)}%)`;
+    }
+    const a = el.querySelector<HTMLAnchorElement>('[data-summary-continue]')!;
+    if (next) {
+      a.href = next;
+      a.textContent = done ? 'Học tiếp →' : 'Bắt đầu học →';
+    } else {
+      a.textContent = 'Đã học hết 🎉';
+      a.href = el.querySelector<HTMLAnchorElement>('.lt-summary__links a')!.href;
+    }
+  });
+</script>

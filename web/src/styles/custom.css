@@ -1,0 +1,300 @@
+:root {
+  --lt-done: #16a34a;
+  --lt-radius: 0.6rem;
+}
+:root[data-theme='dark'] {
+  --lt-done: #4ade80;
+}
+
+/* Bảng SPSS rộng: cho cuộn ngang thay vì tràn */
+.sl-markdown-content table {
+  display: block;
+  overflow-x: auto;
+}
+/* Công thức KaTeX dạng khối dài */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-block: 0.25rem;
+}
+
+/* Sơ đồ mermaid */
+pre.mermaid {
+  background: transparent;
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: var(--lt-radius);
+  padding: 1rem;
+  overflow-x: auto;
+}
+pre.mermaid svg {
+  display: block;
+  margin-inline: auto;
+}
+pre.mermaid.is-zoomed svg {
+  margin-inline: 0;
+}
+.lt-zoom {
+  margin-bottom: 0.5rem;
+}
+
+/* ---------- nút ---------- */
+.lt-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--sl-color-accent);
+  background: var(--sl-color-accent);
+  color: var(--sl-color-black);
+  font-size: var(--sl-text-sm);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  line-height: 1.3;
+}
+.lt-btn:hover {
+  background: var(--sl-color-accent-high);
+  border-color: var(--sl-color-accent-high);
+}
+.lt-btn--ghost {
+  background: transparent;
+  color: var(--sl-color-text-accent);
+}
+.lt-btn--ghost:hover {
+  background: var(--sl-color-accent-low);
+  color: var(--sl-color-text-accent);
+}
+.lt-link-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--sl-color-text-accent);
+  text-decoration: underline;
+  cursor: pointer;
+  font: inherit;
+}
+
+/* ---------- thanh tiến độ ---------- */
+.lt-bar {
+  height: 0.6rem;
+  border-radius: 999px;
+  background: var(--sl-color-gray-6);
+  overflow: hidden;
+}
+.lt-bar--thin {
+  height: 0.3rem;
+}
+.lt-bar > span {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: var(--lt-done);
+  transition: width 0.3s ease;
+}
+
+/* ---------- hộp tiến độ cuối bài ---------- */
+.lt-box {
+  margin-top: 3rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--sl-color-gray-5);
+  border-left: 4px solid var(--sl-color-accent);
+  border-radius: var(--lt-radius);
+  background: var(--sl-color-gray-7, var(--sl-color-gray-6));
+  display: grid;
+  gap: 0.75rem;
+}
+.lt-box.is-done {
+  border-left-color: var(--lt-done);
+}
+.lt-box__meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  font-size: var(--sl-text-sm);
+  color: var(--sl-color-gray-3);
+}
+.lt-box__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+[data-mark-done] .lt-when-done,
+[data-mark-done][aria-pressed='true'] .lt-when-todo {
+  display: none;
+}
+[data-mark-done][aria-pressed='true'] .lt-when-done {
+  display: inline;
+}
+[data-mark-done][aria-pressed='true'] {
+  background: var(--lt-done);
+  border-color: var(--lt-done);
+}
+
+/* ✓ trên thanh bên */
+nav.sidebar a.lt-sidebar-done::after {
+  content: '✓';
+  margin-inline-start: auto;
+  padding-inline-start: 0.5rem;
+  color: var(--lt-done);
+  font-weight: 700;
+}
+
+/* ---------- trang chủ ---------- */
+.lt-summary {
+  margin-block: 1rem 2rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: var(--lt-radius);
+  display: grid;
+  gap: 0.75rem;
+}
+.lt-summary__links {
+  margin: 0;
+  font-size: var(--sl-text-sm);
+}
+
+/* ---------- trang lộ trình ---------- */
+.lt-roadmap {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+.lt-overall {
+  display: grid;
+  gap: 0.6rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: var(--lt-radius);
+  position: sticky;
+  top: calc(var(--sl-nav-height) + 0.5rem);
+  z-index: 2;
+  background: var(--sl-color-bg);
+}
+.lt-overall__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+.lt-stages {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 1.25rem;
+}
+.lt-stage {
+  padding: 1.1rem 1.25rem 1.25rem;
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: var(--lt-radius);
+  display: grid;
+  gap: 0.7rem;
+  scroll-margin-top: calc(var(--sl-nav-height) + 7rem);
+}
+.lt-stage.is-complete {
+  border-color: var(--lt-done);
+}
+.lt-stage__head {
+  display: flex;
+  gap: 0.9rem;
+  align-items: center;
+}
+.lt-stage__head h2 {
+  margin: 0;
+  font-size: var(--sl-text-h4);
+}
+.lt-stage__num {
+  flex: none;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  background: var(--sl-color-accent-low);
+  color: var(--sl-color-text-accent);
+}
+.lt-stage.is-complete .lt-stage__num {
+  background: var(--lt-done);
+  color: var(--sl-color-black);
+}
+.lt-stage__sub,
+.lt-stage__goal,
+.lt-stage__lock {
+  margin: 0;
+  font-size: var(--sl-text-sm);
+}
+.lt-stage__sub {
+  color: var(--sl-color-gray-3);
+}
+.lt-stage__lock {
+  color: var(--sl-color-orange-high);
+}
+.lt-items {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.15rem;
+}
+.lt-item {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 0.6rem;
+  align-items: center;
+  padding: 0.35rem 0.4rem;
+  border-radius: 0.4rem;
+}
+.lt-item:hover {
+  background: var(--sl-color-gray-6);
+}
+.lt-item input,
+.lt-checkpoint input {
+  width: 1.05rem;
+  height: 1.05rem;
+  accent-color: var(--lt-done);
+  cursor: pointer;
+}
+.lt-item.is-done a {
+  color: var(--sl-color-gray-3);
+  text-decoration: line-through;
+}
+.lt-kind {
+  font-size: var(--sl-text-xs);
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  white-space: nowrap;
+}
+.lt-kind--doc {
+  color: var(--sl-color-blue-high);
+}
+.lt-kind--index {
+  color: var(--sl-color-purple-high);
+}
+.lt-kind--practice {
+  color: var(--sl-color-orange-high);
+}
+.lt-kind--exam {
+  color: var(--sl-color-red-high);
+}
+.lt-checkpoint {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  padding: 0.7rem 0.8rem;
+  border-radius: 0.4rem;
+  background: var(--sl-color-accent-low);
+  font-size: var(--sl-text-sm);
+  cursor: pointer;
+}
+.lt-checkpoint input {
+  margin-top: 0.15rem;
+}
+.lt-reset {
+  font-size: var(--sl-text-sm);
+  color: var(--sl-color-gray-3);
+}

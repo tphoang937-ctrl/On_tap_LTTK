@@ -1,0 +1,96 @@
+---
+// Ghi đè Footer của Starlight: thêm hộp tiến độ lộ trình phía trên footer mặc định,
+// đánh dấu ✓ các bài đã học trên thanh bên, và vẽ sơ đồ mermaid nếu trang có.
+import Default from '@astrojs/starlight/components/Footer.astro';
+import { findInRoadmap, STAGES } from '../data/roadmap-resolved';
+import { BASE } from '../../site.config.mjs';
+
+const loc = findInRoadmap(Astro.url.pathname);
+---
+
+{
+  loc && (
+    <section class="lt-box not-content" data-progress-url={loc.item.url}>
+      <div class="lt-box__meta">
+        <a href={`${BASE}/lo-trinh/#${loc.stage.id}`}>
+          Giai đoạn {loc.stage.index} / {STAGES.length - 1}: {loc.stage.title}
+        </a>
+        <span>
+          Mục {loc.pos}/{loc.stage.items.length} · {loc.item.kindLabel}
+        </span>
+      </div>
+      <div class="lt-box__actions">
+        <button type="button" class="lt-btn" data-mark-done aria-pressed="false">
+          <span class="lt-when-todo">Đánh dấu đã học</span>
+          <span class="lt-when-done">✓ Đã học xong</span>
+        </button>
+        {loc.next ? (
+          <a class="lt-btn lt-btn--ghost" href={loc.next.item.url}>
+            Tiếp theo: {loc.next.item.label} →
+          </a>
+        ) : (
+          <a class="lt-btn lt-btn--ghost" href={`${BASE}/lo-trinh/`}>
+            Hoàn thành lộ trình 🎉 Xem lại tiến độ →
+          </a>
+        )}
+      </div>
+    </section>
+  )
+}
+
+<Default />
+
+<script>
+  import { isDone, setDone, onProgress, norm } from '../scripts/progress';
+
+  // Nút "Đánh dấu đã học"
+  const box = document.querySelector<HTMLElement>('[data-progress-url]');
+  if (box) {
+    const url = box.dataset.progressUrl!;
+    const btn = box.querySelector<HTMLButtonElement>('[data-mark-done]')!;
+    onProgress(() => {
+      const done = isDone(url);
+      btn.setAttribute('aria-pressed', String(done));
+      box.classList.toggle('is-done', done);
+    });
+    btn.addEventListener('click', () => setDone(url, !isDone(url)));
+  }
+
+  // Dấu ✓ trên thanh bên
+  onProgress(() => {
+    document.querySelectorAll<HTMLAnchorElement>('nav.sidebar a[href]').forEach((a) => {
+      a.classList.toggle('lt-sidebar-done', isDone(norm(new URL(a.href).pathname)));
+    });
+  });
+
+  // Sơ đồ mermaid: chỉ tải thư viện khi trang có sơ đồ
+  const diagrams = document.querySelectorAll<HTMLElement>('pre.mermaid');
+  if (diagrams.length) {
+    import('mermaid').then(async ({ default: mermaid }) => {
+      const dark = document.documentElement.dataset.theme === 'dark';
+      mermaid.initialize({
+        startOnLoad: false,
+        theme: dark ? 'dark' : 'default',
+        securityLevel: 'strict',
+      });
+      await mermaid.run({ nodes: [...diagrams] });
+      // Mặc định thu vừa khung; nút "Phóng to" chuyển sang kích thước thật (cuộn ngang)
+      diagrams.forEach((pre) => {
+        const svg = pre.querySelector('svg');
+        if (!svg) return;
+        const fit = svg.style.maxWidth;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'lt-btn lt-btn--ghost lt-zoom';
+        btn.textContent = 'Phóng to sơ đồ';
+        btn.addEventListener('click', () => {
+          const zoomed = pre.classList.toggle('is-zoomed');
+          svg.style.width = zoomed ? fit : '';
+          svg.style.maxWidth = zoomed ? 'none' : fit;
+          btn.textContent = zoomed ? 'Thu vừa khung' : 'Phóng to sơ đồ';
+        });
+        pre.before(btn);
+      });
+    });
+  }
+</script>

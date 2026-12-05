@@ -1,0 +1,45 @@
+---
+title: Ôn tập Lý thuyết thống kê
+description: Lộ trình ôn thi học phần Lý thuyết thống kê (858006 – ĐH Sài Gòn).
+template: splash
+hero:
+  tagline: Học phần 858006 · ĐH Sài Gòn. Thi tự luận 90 phút, đề đóng, đọc và phân tích bảng kết quả SPSS, mặc định α = 0,05.
+  actions:
+    - text: Xem lộ trình học
+      link: /On_tap_LTTK/lo-trinh/
+      icon: right-arrow
+    - text: Bản đồ ôn thi
+      link: /On_tap_LTTK/ban-do/
+      variant: minimal
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+import ProgressSummary from '../../components/ProgressSummary.astro';
+
+<ProgressSummary />
+
+## Cách học
+
+<CardGrid>
+  <Card title="1. Nắm khung đề" icon="open-book">
+    Cấu trúc đề, khung ý a, b, c và quy trình kiểm định 4 bước dùng cho mọi câu.
+  </Card>
+  <Card title="2. Học 6 dạng ★★★" icon="star">
+    One-Sample T, Levene, Independent T, Paired T, Chi-Square và Binomial: đều đã xuất hiện trong đề thi.
+  </Card>
+  <Card title="3. Đọc bảng SPSS" icon="magnifier">
+    14 chỉ số như Sig., df, Std. Error Mean, Expected Count: ý nghĩa và cách tính lại cho ý b.
+  </Card>
+  <Card title="4. Luyện đề" icon="pencil">
+    2 đề thật HK1 2024–2025, có bài điền chỗ trống và lời giải chi tiết.
+  </Card>
+</CardGrid>
+
+## Đi thẳng tới
+
+<CardGrid>
+  <LinkCard title="Dạng bài" description="10 phép kiểm định, xếp theo mức ưu tiên" href="/On_tap_LTTK/dang-bai/" />
+  <LinkCard title="Chỉ số SPSS" description="Giải thích từng cột trong bảng kết quả" href="/On_tap_LTTK/chi-so/" />
+  <LinkCard title="Bài thực hành" description="14 bài: thao tác SPSS, bảng kết quả, kết luận" href="/On_tap_LTTK/thuc-hanh/" />
+  <LinkCard title="Bộ dữ liệu" description="Tải các tệp .sav để tự chạy SPSS" href="/On_tap_LTTK/du-lieu/" />
+</CardGrid>

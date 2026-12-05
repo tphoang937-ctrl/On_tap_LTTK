@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.astro/
+
+# Sinh tự động bởi scripts/sync-content.mjs từ ghi chú ở gốc repo
+src/content/docs/*
+!src/content/docs/index.mdx
+!src/content/docs/lo-trinh.mdx
+src/data/pages.json
+public/files/

@@ -21,7 +21,21 @@ npm run preview    # xem bản build
 | `src/components/Roadmap.astro` | Trang lộ trình có ô đánh dấu và thanh tiến độ |
 | `src/components/Footer.astro` | Hộp "Đánh dấu đã học / Tiếp theo" ở cuối mỗi bài, dấu ✓ trên thanh bên, vẽ sơ đồ mermaid |
 | `src/scripts/progress.ts` | Lưu tiến độ trong `localStorage` của trình duyệt |
+| `scripts/fib.mjs` | Biến bài điền chỗ trống (tag `dien-cho-trong`) thành trắc nghiệm A/B/C/D, tự sinh phương án sai |
+| `src/data/fib-overrides.mjs` | Ghi đè phương án sai cho ô nào tự sinh chưa hợp lý |
+| `src/scripts/fib.ts` | Bảng chọn, chấm điểm từng câu, lưu lựa chọn trên trình duyệt |
 | `site.config.mjs` | Địa chỉ trang, base path, URL repo |
+
+## Trắc nghiệm điền chỗ trống
+
+Mọi ghi chú có tag `dien-cho-trong` đều được chuyển thành trắc nghiệm: mỗi ô `` `[n]` ________ `` thành một nút chọn, đáp án đúng lấy từ danh sách `` `[n]` `đáp án` `` trong khối `<details>` cuối mỗi câu. Phương án sai được sinh tự động:
+
+- **Số:** các số khác trong cùng câu (lỗi đọc nhầm ô SPSS), cùng các bẫy như n−1/n+1 hay Sig. nhân đôi/chia đôi.
+- **Dấu so sánh, cặp từ đối lập** (bác bỏ / chưa đủ cơ sở bác bỏ…): lấy trong nhóm từ tương ứng.
+- **Giả thuyết:** đổi dấu quan hệ. **Công thức:** bỏ căn, đảo tử/mẫu, n−1 → n+1…
+- Giá trị ghi trong ghi chú đáp án (ví dụ `(.65)`) được coi là cách viết đúng, không bao giờ thành phương án sai.
+
+Ô nào có phương án chưa hợp lý thì thêm vào `src/data/fib-overrides.mjs`.
 
 ## Ghi chú
 

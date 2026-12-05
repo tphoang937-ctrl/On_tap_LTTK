@@ -11,7 +11,7 @@ export default defineConfig({
   trailingSlash: 'always',
   markdown: {
     remarkPlugins: [remarkMath],
-    rehypePlugins: [[rehypeKatex, { strict: false, output: 'html' }]],
+    rehypePlugins: [[rehypeKatex, { strict: 'ignore', output: 'html' }]],
   },
   integrations: [
     starlight({
@@ -20,7 +20,15 @@ export default defineConfig({
       defaultLocale: 'root',
       locales: { root: { label: 'Tiếng Việt', lang: 'vi' } },
       social: [{ icon: 'github', label: 'GitHub', href: REPO_URL }],
-      customCss: ['katex/dist/katex.min.css', './src/styles/custom.css'],
+      customCss: [
+        '@fontsource/be-vietnam-pro/400.css',
+        '@fontsource/be-vietnam-pro/400-italic.css',
+        '@fontsource/be-vietnam-pro/500.css',
+        '@fontsource/be-vietnam-pro/600.css',
+        '@fontsource/be-vietnam-pro/700.css',
+        'katex/dist/katex.min.css',
+        './src/styles/custom.css',
+      ],
       components: {
         Footer: './src/components/Footer.astro',
       },

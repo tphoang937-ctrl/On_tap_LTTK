@@ -63,6 +63,9 @@ const loc = findInRoadmap(Astro.url.pathname);
     });
   });
 
+  // Trắc nghiệm điền chỗ trống: chỉ tải khi trang có
+  if (document.querySelector('.fib-top')) import('../scripts/fib');
+
   // Sơ đồ mermaid: chỉ tải thư viện khi trang có sơ đồ
   const diagrams = document.querySelectorAll<HTMLElement>('pre.mermaid');
   if (diagrams.length) {

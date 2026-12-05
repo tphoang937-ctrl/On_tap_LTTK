@@ -12,6 +12,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { BASE, REPO_URL, REPO_BRANCH } from '../site.config.mjs';
 import { ROADMAP } from '../src/data/roadmap.mjs';
+import { isFillInBlank, transformFillInBlank } from './fib.mjs';
 
 const WEB = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ROOT = path.resolve(WEB, '..');
@@ -247,6 +248,12 @@ function convertPage(relPath, info) {
     return '';
   });
   fm = fm ?? '';
+  // Bài điền chỗ trống → trắc nghiệm A/B/C/D từng ô
+  if (isFillInBlank(fm)) {
+    const r = transformFillInBlank(body, info.slug);
+    body = r.body;
+    info.quizBlanks = r.total;
+  }
   if (!/^title:/m.test(fm)) fm = `title: ${yamlStr(h1 ?? info.label ?? relPath)}\n` + fm;
   const titleMatch = fm.match(/^title:\s*(.+)$/m);
   info.title = titleMatch ? titleMatch[1].replace(/^["']|["']$/g, '') : info.label;
@@ -319,7 +326,11 @@ for (const stage of ROADMAP) {
 }
 
 const copied = [...assets.values()].filter((a) => a.copyTo).length;
-console.log(`sync: ${[...pages.values()].filter((p) => p.abs).length} trang, ${copied} tệp đính kèm.`);
+const quizzes = [...pages.values()].filter((p) => p.quizBlanks);
+console.log(
+  `sync: ${[...pages.values()].filter((p) => p.abs).length} trang, ${copied} tệp đính kèm, ` +
+    `${quizzes.length} bài trắc nghiệm (${quizzes.reduce((n, p) => n + p.quizBlanks, 0)} ô).`,
+);
 if (warnings.length) {
   console.warn(`sync: ${warnings.length} cảnh báo:\n  - ` + warnings.join('\n  - '));
 }

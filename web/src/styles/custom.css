@@ -1,21 +1,146 @@
 :root {
   --lt-done: #16a34a;
   --lt-radius: 0.6rem;
+
+  /* ---------- Chữ ---------- */
+  --sl-font: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --sl-line-height: 1.7;
+  --sl-line-height-headings: 1.3;
+  /* Thang cỡ tiêu đề gọn hơn mặc định để tiêu đề dài không xuống 3 dòng */
+  --sl-text-title: 1.875rem;
+  --sl-text-h1: 1.75rem;
+  --sl-text-h2: 1.4rem;
+  --sl-text-h3: 1.15rem;
+  --sl-text-h4: 1.02rem;
+  --sl-text-h5: 1rem;
+  --sl-content-width: 46rem;
+}
+@media (min-width: 72rem) {
+  :root {
+    --sl-text-title: 2.125rem;
+    --sl-text-h1: 2rem;
+    --sl-text-h2: 1.55rem;
+    --sl-text-h3: 1.2rem;
+  }
 }
 :root[data-theme='dark'] {
   --lt-done: #4ade80;
 }
 
-/* Bảng SPSS rộng: cho cuộn ngang thay vì tràn */
+/* ---------- Kiểu chữ trong nội dung ---------- */
+h1#_top {
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.sl-markdown-content :is(h1, h2, h3, h4, h5) {
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+  font-weight: 600;
+}
+.sl-markdown-content h2 {
+  margin-top: 2.75rem;
+}
+.sl-markdown-content h3 {
+  margin-top: 1.9rem;
+  color: var(--sl-color-gray-1);
+}
+.sl-markdown-content :is(h2, h3, h4) + :is(h3, h4) {
+  margin-top: 0.9rem;
+}
+/* Mã trong tiêu đề (vd. tên tệp .sav) không phóng thành khối chữ đơn cách */
+.sl-markdown-content :is(h1, h2, h3, h4) code,
+h1#_top code {
+  font-family: inherit;
+  font-size: 0.92em;
+  font-weight: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--sl-color-text-accent);
+}
+.sl-markdown-content :is(p, li) {
+  text-wrap: pretty;
+}
+.sl-markdown-content li + li,
+.sl-markdown-content li > :is(ul, ol) {
+  margin-top: 0.3rem;
+}
+/* Mã nội tuyến: nhỏ, nhạt, không làm vỡ nhịp dòng */
+.sl-markdown-content :not(pre) > code {
+  font-size: 0.84em;
+  padding: 0.08em 0.36em;
+  margin-block: 0;
+  border: none;
+  border-radius: 0.3em;
+  background: var(--sl-color-gray-6);
+  color: var(--sl-color-gray-1);
+  overflow-wrap: anywhere;
+}
+/* Liên kết: gạch chân mảnh, đậm lên khi rê chuột */
+.sl-markdown-content a:not(.not-content *) {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+}
+.sl-markdown-content a:not(.not-content *):hover {
+  text-decoration-color: currentColor;
+}
+.sl-markdown-content img {
+  border-radius: var(--lt-radius);
+  border: 1px solid var(--sl-color-gray-5);
+}
+.sl-markdown-content hr {
+  margin-block: 2.5rem;
+  border-color: var(--sl-color-hairline);
+}
+
+/* ---------- Bảng SPSS ---------- */
 .sl-markdown-content table {
   display: block;
   overflow-x: auto;
+  width: max-content;
+  max-width: 100%;
+  font-size: var(--sl-text-sm);
+  font-variant-numeric: tabular-nums;
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: var(--lt-radius);
+  border-collapse: separate;
+  border-spacing: 0;
 }
-/* Công thức KaTeX dạng khối dài */
+.sl-markdown-content :is(th, td) {
+  padding: 0.45rem 0.8rem;
+  border-bottom: 1px solid var(--sl-color-gray-5);
+  line-height: 1.45;
+}
+.sl-markdown-content tr:last-child td {
+  border-bottom: none;
+}
+.sl-markdown-content th {
+  white-space: nowrap;
+  font-weight: 600;
+  background: var(--sl-color-gray-6);
+  color: var(--sl-color-white);
+}
+
+/* ---------- Công thức ---------- */
+.katex {
+  font-size: 1.06em;
+}
 .katex-display {
   overflow-x: auto;
   overflow-y: hidden;
   padding-block: 0.25rem;
+}
+
+/* ---------- Trang chủ ---------- */
+.hero h1 {
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+.hero .tagline {
+  max-width: 34rem;
+  text-wrap: pretty;
 }
 
 /* Sơ đồ mermaid */
@@ -297,4 +422,215 @@ nav.sidebar a.lt-sidebar-done::after {
 .lt-reset {
   font-size: var(--sl-text-sm);
   color: var(--sl-color-gray-3);
+}
+
+/* ---------- Trắc nghiệm điền chỗ trống ---------- */
+.fib-top {
+  position: sticky;
+  top: calc(var(--sl-nav-height) + 0.25rem);
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  margin-block: 1.25rem 0.5rem;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: var(--lt-radius);
+  background: var(--sl-color-bg);
+  font-size: var(--sl-text-sm);
+  font-variant-numeric: tabular-nums;
+}
+.fib-instant {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  cursor: pointer;
+  color: var(--sl-color-gray-2);
+}
+.fib-instant input {
+  accent-color: var(--sl-color-accent);
+  width: 1rem;
+  height: 1rem;
+}
+
+/* Ô trong bài */
+.fib-slot {
+  display: inline;
+  font: inherit;
+  line-height: inherit;
+  color: var(--sl-color-gray-3);
+  background: var(--sl-color-gray-6);
+  border: none;
+  border-bottom: 2px solid var(--sl-color-gray-4);
+  border-radius: 0.35em 0.35em 0.15em 0.15em;
+  padding: 0.05em 0.45em 0.05em 0.35em;
+  cursor: pointer;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+.fib-slot:hover,
+.fib-slot[aria-expanded='true'] {
+  border-bottom-color: var(--sl-color-accent);
+  background: var(--sl-color-accent-low);
+}
+.fib-slot:focus-visible {
+  outline: 2px solid var(--sl-color-accent);
+  outline-offset: 2px;
+}
+.fib-num {
+  display: inline-block;
+  min-width: 1.15em;
+  margin-right: 0.35em;
+  font-size: 0.7em;
+  font-weight: 700;
+  vertical-align: 0.12em;
+  color: var(--sl-color-gray-3);
+  font-variant-numeric: tabular-nums;
+}
+.fib-val {
+  font-size: 0.92em;
+}
+.fib.is-filled .fib-slot {
+  color: var(--sl-color-white);
+  border-bottom-color: var(--sl-color-accent);
+}
+.fib.is-correct .fib-slot {
+  background: color-mix(in srgb, var(--lt-done) 16%, transparent);
+  border-bottom-color: var(--lt-done);
+}
+.fib.is-wrong .fib-slot,
+.fib.is-missing .fib-slot {
+  background: color-mix(in srgb, var(--sl-color-red) 16%, transparent);
+  border-bottom-color: var(--sl-color-red);
+}
+.fib.is-wrong .fib-val {
+  text-decoration: line-through;
+  text-decoration-color: color-mix(in srgb, var(--sl-color-red) 70%, transparent);
+}
+.fib-fix {
+  margin-left: 0.4em;
+  font-size: 0.9em;
+  color: var(--lt-done);
+}
+.fib-fix__label {
+  white-space: nowrap;
+  font-size: 0.85em;
+  font-weight: 600;
+}
+
+/* Bảng chọn */
+.fib-pop {
+  position: fixed;
+  z-index: 1000;
+  display: grid;
+  gap: 0.15rem;
+  max-height: min(60vh, 28rem);
+  overflow-y: auto;
+  padding: 0.35rem;
+  background: var(--sl-color-bg-nav);
+  border: 1px solid var(--sl-color-gray-5);
+  border-radius: 0.75rem;
+  box-shadow: var(--sl-shadow-lg);
+  font-size: var(--sl-text-sm);
+}
+.fib-pop[hidden] {
+  display: none;
+}
+.fib-pop__head {
+  padding: 0.3rem 0.55rem 0.35rem;
+  font-size: var(--sl-text-xs);
+  color: var(--sl-color-gray-3);
+}
+.fib-opt {
+  display: grid;
+  grid-template-columns: 1.7rem 1fr;
+  align-items: center;
+  gap: 0.6rem;
+  width: 100%;
+  padding: 0.5rem 0.55rem;
+  text-align: left;
+  font: inherit;
+  line-height: 1.45;
+  color: var(--sl-color-white);
+  background: none;
+  border: 1px solid transparent;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+.fib-opt:hover,
+.fib-opt:focus-visible {
+  background: var(--sl-color-gray-6);
+  outline: none;
+}
+.fib-letter {
+  display: grid;
+  place-items: center;
+  width: 1.7rem;
+  height: 1.7rem;
+  border-radius: 50%;
+  border: 1px solid var(--sl-color-gray-4);
+  font-size: var(--sl-text-xs);
+  font-weight: 700;
+  color: var(--sl-color-gray-2);
+}
+.fib-opt[aria-selected='true'] {
+  border-color: var(--sl-color-accent);
+}
+.fib-opt[aria-selected='true'] .fib-letter {
+  background: var(--sl-color-accent);
+  border-color: var(--sl-color-accent);
+  color: var(--sl-color-black);
+}
+.fib-opt.is-answer {
+  border-color: var(--lt-done);
+}
+.fib-opt.is-answer .fib-letter {
+  background: var(--lt-done);
+  border-color: var(--lt-done);
+  color: var(--sl-color-black);
+}
+.fib-opt.is-wrong .fib-letter {
+  background: var(--sl-color-red);
+  border-color: var(--sl-color-red);
+  color: var(--sl-color-black);
+}
+.fib-opt .katex {
+  font-size: 1.05em;
+}
+.fib-note {
+  margin-top: 0.2rem;
+  padding: 0.5rem 0.6rem 0.35rem;
+  border-top: 1px solid var(--sl-color-gray-5);
+  font-size: var(--sl-text-xs);
+  color: var(--sl-color-gray-2);
+}
+.fib-note::before {
+  content: 'Ghi chú: ';
+  font-weight: 600;
+}
+
+/* Thanh kiểm tra cuối mỗi câu */
+.fib-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  margin-block: 1.5rem 1rem;
+  padding-top: 1rem;
+  border-top: 1px dashed var(--sl-color-gray-5);
+}
+.fib-score {
+  font-size: var(--sl-text-sm);
+  color: var(--sl-color-gray-3);
+  font-variant-numeric: tabular-nums;
+}
+.fib-score[data-state] {
+  font-weight: 600;
+  color: var(--sl-color-white);
+}
+.fib-score[data-state='perfect'] {
+  color: var(--lt-done);
 }
